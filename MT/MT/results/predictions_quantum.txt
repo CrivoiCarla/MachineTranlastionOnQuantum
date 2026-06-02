@@ -1,0 +1,216 @@
+Checkpoint: tatoeba_en_ro_quantum.pt  |  tatoeba_en_ro / quantum  |  split=test  |  device=cpu
+  Tatoeba EN->RO: incarcare din eng-ron.tar ...
+  Tatoeba EN->RO: 5000 perechi reale (max_len=15)
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  #     EN                             REF RO                         PRED RO                         BLEU   chrF    TER  ROUGE-L
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  1     i would go to the movies if i  merg la film daca am timp .    as merge la film daca as timp   0.000  0.645  0.429  0.675
+  2     he knows very well how to dece el stie foarte bine cum sa oam el stie foarte foarte sa sa in  0.000  0.425  0.375  0.625
+  3     houses were up the .           erau de-a lungul autostrazii . dan a a fost a a a sale .       0.000  0.112  1.600  0.151
+  4     i suppose you are right .      presupun ca ai dreptate .      te sunt de ce sunt .            0.000  0.146  1.000  0.185
+  5     drive !                        condu !                        asculta !                       0.000  0.078  0.500  0.500
+  6     again .                        din nou .                      . .                             0.000  0.028  0.667  0.386
+  7     he ate the apple .             el a mancat marul .            el a fugit pe .                 0.000  0.109  0.400  0.600
+  8     i am not .                     nu sunt .                      nu sunt sunt .                  0.000  0.776  0.333  0.880
+  9     i noticed a change .           am observat o .                ma simt o .                     0.000  0.140  0.500  0.500
+  10    i want to go to new york .     vreau sa merg la new york .    vreau sa merg in boston .       0.000  0.484  0.429  0.607
+  11    i'm sorry i was rude to you .  imi pare rau ca am fost nepoli imi pare ca ca sa te .          0.000  0.207  0.600  0.456
+  12    he's just an ordinary student  el este doar un student obisnu el a un un . .                  0.000  0.077  0.571  0.455
+  13    i should head out .            trebuie sa plec .              am uitat sa . .                 0.000  0.102  0.750  0.454
+  14    it's a design flaw .           este o greseala de .           este o o . .                    0.000  0.205  0.400  0.600
+  15    does it sound good to you ?    e bine asa ?                   iti iti bine ?                  0.000  0.219  0.750  0.500
+  16    it's useless to keep on thinki e inutil sa mai gandesc .      este sa sa sa mai devreme .     0.000  0.208  0.667  0.468
+  17    one year has twelve months .   un an are douasprezece luni .  o are are de .                  0.000  0.138  0.667  0.358
+  18    can you estimate its value ?   ii poti ?                      poti sa dai la ? ?              0.000  0.278  1.667  0.473
+  19    stone no is a .                o piatra care se nu prinde e u chiar nu a face ca o este o o   0.000  0.143  1.222  0.196
+  20    he asked the lady standing nex el i-a pus niste intrebari doa el a pus sa sa el la la .       0.000  0.120  0.727  0.393
+  21    he's very straightforward .    el este foarte cinstit .       el este foarte sexy .           0.000  0.575  0.200  0.800
+  22    nobody was home .              nu era nimeni acasa .          nimeni nu a fost . .            0.000  0.298  0.800  0.370
+  23    i guess you are right .        cred ca ai dreptate .          te iubesc de ce .               0.000  0.115  0.800  0.200
+  24    i agree to go with him .       sunt de acord sa merg cu el .  sunt cu cu cu cu cu cu cu .     0.000  0.121  0.750  0.357
+  25    do you have any books to read  ai carti de citit ?            ai vreo vreo la fereastra ?     0.000  0.082  0.800  0.370
+  26    i know now .                   stiu acum .                    stiu acum .                     1.000  1.000  0.000  1.000
+  27    i won't ask you anything else  nu te voi mai intreba nimic al nu te voi ca tu tu .            0.000  0.212  0.556  0.489
+  28    i don't know how to say it .   nu stiu cum sa o spun .        nu stiu sa sa fac .             0.000  0.302  0.429  0.607
+  29    don't mislead me .             nu ma duce pe .                nu ma insela .                  0.000  0.199  0.400  0.654
+  30    he is in touch with all kinds  el tine legatura cu tot felul  el este de de de de de .        0.000  0.079  0.667  0.349
+  31    it's snowing today .           ninge azi .                    ninge astazi .                  0.000  0.640  0.333  0.667
+  32    i will overlook your this time de data asta , voi trece cu ve te voi uita , va va va ta .     0.000  0.192  0.700  0.313
+  33    his is a bad omen for the futu lui este un semn rau pentru vi lui lui este un vulcan de a .   0.000  0.301  0.625  0.476
+  34    i thought tom was nice .       am crezut ca tom era bun .     credeam ca tom a fost .         0.000  0.269  0.571  0.455
+  35    one for all and all for one .  toti pentru unul si unul pentr o pentru pentru pentru pentru   0.000  0.290  0.625  0.375
+  36    it's just a .                  este doar un .                 este o o o .                    0.000  0.212  0.750  0.454
+  37    i haven't forgotten .          nu am uitat .                  nu am vazut .                   0.000  0.273  0.250  0.750
+  38    it has a flaw .                are un defect .                a nins o . .                    0.000  0.045  1.000  0.227
+  39    , look , a !                   hei , uite , o cu trei capete  ok , , , , , , un un !          0.000  0.056  0.778  0.319
+  40    i don't like people at me .    nu-mi place ca oamenii sa se u nu-mi place place ma ma ma .    0.000  0.324  0.700  0.342
+  41    i found the new magazine very  noua revista mi s-a parut foar am simtit foarte foarte de de   0.000  0.209  0.875  0.250
+  42    a is not a bird any more than  un nu e pasare mai mult decat  un un nu este un un de este o   0.000  0.235  1.000  0.344
+  43    many happy returns to all who  la multi ani tuturor celor ce  multi au au pentru pentru pent  0.000  0.181  0.909  0.273
+  44    i promise i won't do this agai promit ca nu voi mai face asta nu pot sa nu pot asta asta .    0.000  0.194  0.750  0.375
+  45    i felt very happy .            m-am simtit foarte fericita .  m-am simtit foarte foarte .     0.000  0.688  0.200  0.800
+  46    he is .                        este .                         el este dezordonat .            0.000  0.295  1.000  0.709
+  47    cars are in strong .           e o mare pentru de .           preturile sunt in in in de . .  0.000  0.165  1.000  0.293
+  48    is that a bus or a car ?       asta e un autobuz sau o masina este un un o o noua ?           0.000  0.125  0.625  0.395
+  49    he's away .                    el e plecat .                  el este . .                     0.000  0.165  0.500  0.500
+  50    general failed to any indians  a in a cel putin un .          a a fost sa sa sa fie in . .    0.000  0.107  1.143  0.365
+  51    mary said that she plays the , mary a spus ca si ea canta la  mary a spus ca mary mary mary   0.323  0.435  0.444  0.582
+  52    i doubt the truth of his .     ma indoiesc de adevarul .      am primit de de de .            0.000  0.119  0.800  0.370
+  53    in winter , night quickly .    iarna , noapte vine devreme .  in iarna , . .                  0.000  0.212  0.667  0.537
+  54    i have too many things on my m am prea multe lucruri in minte am avut de de de de de el .     0.000  0.075  0.778  0.222
+  55    i really spoke too .           chiar am vorbit prea .         chiar am spus ca am facut .     0.000  0.307  0.800  0.515
+  56    i go to visit my friend in the o sa-mi vizitez prietenul la s am sa ma la la in in fiecare i  0.000  0.120  0.833  0.250
+  57    i was if you were going to sho ma daca ai de gand sa apari az daca as daca sa sa sa sa daca   0.000  0.213  0.778  0.333
+  58    i felt attracted to him .      m-am simtit atras de el .      m-am simtit cu el .             0.000  0.503  0.333  0.716
+  59    for the time being , we must g pentru moment , trebuie sa-i p pentru , , , , sa sa . .        0.000  0.114  0.667  0.333
+  60    i hate dismissive people .     urasc oamenii .                urasc urasc . .                 0.000  0.247  0.667  0.587
+  61    i hope your plan will work out sper ca planul tau sa .        sper ca va va in in . .         0.000  0.260  0.833  0.440
+  62    diligence is the mother of goo harnicia este mama norocului . micul este este de de . .       0.000  0.140  1.000  0.344
+  63    i think i have a theory about  cred ca am o despre acel lucru cred ca am o o .                0.385  0.333  0.375  0.696
+  64    i'm studying .                 invat .                        sunt ocupat . .                 0.000  0.179  1.500  0.355
+  65    he's so stupid , i i can't sta e atat de prost , iti jur ca n el nu , dar nu pot sa nu .      0.000  0.127  0.833  0.279
+  66    let's unearth the .            hai sa scoatem .               hai sa scoatem cartofii .       0.000  0.793  0.250  0.907
+  67    i would rather than steal .    mai bine mor de foame decat sa as fi fi mai mult decat decat   0.000  0.208  0.778  0.349
+  68    a child the fire .             un copil ars se teme de foc .  un miros a fost un de . .       0.000  0.143  0.625  0.375
+  69    i think i've understood .      cred ca am inteles .           cred ca am tendinita .          0.000  0.459  0.200  0.800
+  70    can this car go any faster ?   poate masina asta sa mearga ma pot sa sa ma in ? ?             0.000  0.148  0.750  0.263
+  71    i can give it a shot .         pot sa incerc .                pot sa pot o o . .              0.000  0.252  1.000  0.574
+  72    he's always changing his mind  el intotdeauna se .            el intotdeauna intotdeauna int  0.000  0.607  0.750  0.622
+  73    i'm staying at that hotel .    stau la acela .                sunt la la . .                  0.000  0.179  0.750  0.454
+  74    everyone is at us .            toti se uita la noi .          toti este este de de . .        0.000  0.149  0.833  0.312
+  75    i will shoot him .             o sa-l impusc .                voi voi veni .                  0.000  0.042  0.750  0.250
+  76    i think my living with you has cred ca meu cu tine ti-a modul cred ca e timpul cu mea cu mea  0.000  0.256  0.700  0.384
+  77    my name is , but please call m numele meu este dar te rog sa  numele meu este , , , , dar es  0.000  0.406  0.636  0.455
+  78    i'll ask when the train will g voi intreba cand va ajunge tre voi voi astepta in timpul in i  0.000  0.137  0.857  0.270
+  79    i think it's time for me to ge cred ca e vremea pentru mine s cred ca e timpul pentru mine s  0.000  0.431  0.364  0.661
+  80    either he is to blame , or i a fie el e de vina , fie eu sunt el este , , , dar , dar .       0.000  0.101  0.700  0.313
+  81    !                              respira !                      excelent !                      0.000  0.041  0.500  0.500
+  82    i with my sister .             m-am sfatuit cu sora mea .     mi-am pierdut cu mea meu .      0.000  0.205  0.667  0.500
+  83    he looks old for his age .     el arata pentru varsta lui .   el a venit pe pe pe . .         0.000  0.118  1.000  0.293
+  84    i can't judge .                nu pot distanta .              nu pot sa inteleg .             0.000  0.279  0.500  0.680
+  85    everyone is regardless of nati toata lumea , indiferent de na toti este este de de lui .      0.000  0.135  0.778  0.244
+  86    a tall man came up to me .     un barbat inalt a venit la min o de a a la la mine la mine .   0.000  0.265  0.750  0.454
+  87    i just can't get along with hi pur si simplu nu ma inteleg cu nu nu pot sa nu cu el .         0.000  0.189  0.667  0.466
+  88    our legs touched .             picioarele noastre s-au atins  tevile noastre de . .           0.000  0.311  0.600  0.400
+  89    in our culture , we can't be m in cultura noastra , nu ne put in final , , , nu se , sa se l  0.000  0.096  0.917  0.302
+  90    i will do everything in my pow voi face tot ce imi sta in put voi voi in in in in .           0.000  0.090  0.667  0.367
+  91    i'll put some salt in the .    voi pune niste sare in .       voi voi in in in in .           0.000  0.151  0.667  0.468
+  92    i'd love to go with you .      mi-ar placea sa merg cu tine . mi-ar placea sa sa cu cu tine   0.000  0.689  0.286  0.810
+  93    did you tell tom how much fun  i-ai spus lui tom cat de mult  stiai ca tom tom si mary ?      0.000  0.143  0.778  0.244
+  94    i'd like to talk to you on sky as vrea sa vorbesc cu tine pe  as vrea sa sa te sarut sa te s  0.000  0.212  0.615  0.425
+  95    i hope i can convince tom to h sper ca il pot pe tom sa ne aj sper ca tom sa sa sa sa sa . .  0.000  0.270  0.600  0.500
+  96    in japan , the new school year in japonia noul an incepe in a in in , , , in in in in in .    0.000  0.113  1.000  0.325
+  97    he seems to be rich .          pare sa fie bogat .            el a sa sa fie .                0.000  0.243  0.800  0.555
+  98    are you sure you can the respo esti sigur ca poti face fata ? te gandesti ca te gandesti de   0.000  0.114  1.000  0.156
+  99    how did you come up with this  cum ti-a venit aceasta idee ?  cum poti sa asta asta ?         0.000  0.181  0.667  0.333
+  100   how long is the ?              cat este de lung ?             cat de adanc de inalt de munca  0.000  0.179  1.000  0.482
+  101   if you can read this , it mean daca poti sa asta inseamna ca  daca te poti ca , , nu te rog   0.000  0.110  0.846  0.255
+  102   i'll lend it to you .          voi imprumuta .                voi voi voi .                   0.000  0.112  0.667  0.587
+  103   it's been an eye-opening exper a fost o experienta care mi-a  a fost o experienta revelatoar  0.326  0.459  0.444  0.643
+  104   he a stone at the dog .        el a cu o piatra in caine .    el a un un jurnal la . .        0.000  0.114  0.625  0.375
+  105   how did the traffic accident h cum s-a produs accidentul de ? cum a fost de a fost ?          0.000  0.117  0.833  0.468
+  106   it's raining again .           ploua .                        este ora .                      0.000  0.109  1.000  0.415
+  107   !                              maxim !                        excelent !                      0.000  0.051  0.500  0.500
+  108   i'm so fat .                   sunt asa de gras .             sunt bucur .                    0.000  0.163  0.600  0.478
+  109   education in this world disapp educatia in lume ma dezamagest ma ma pe ma dezamageste .       0.000  0.540  0.500  0.500
+  110   he gave me what money he had w mi-a dat ce bani avea la el .  el m-a fortat sa cu cu el .     0.000  0.133  0.750  0.250
+  111   nothing can stop us .          nimic nu ne poate opri .       nu pot fi in . .                0.000  0.107  0.833  0.333
+  112   i asked tom if he could have i l-am intrebat pe tom daca el o as fi tom sa tom sa fi fi in t  0.000  0.086  0.857  0.157
+  113   i saw tom up the .             l-am vazut pe tom pe .         i-am vazut vazut tom sa tom in  0.000  0.372  1.000  0.415
+  114   i just took a shower .         tocmai am facut un dus .       am vrut o o . .                 0.000  0.089  0.833  0.333
+  115   help me for just a minute .    doar pentru un minut .         lasa-ma sa ma un un un .        0.000  0.103  1.000  0.344
+  116   article 6 . the president shal articolul 6 . presedintele va  articolul 6 6 , , . . .         0.000  0.249  0.625  0.500
+  117   i saw you working and i didn't vazut si nu deranjat .         am vazut sa te si si ai .       0.000  0.291  1.000  0.482
+  118   he'll be along in ten minutes  el va fi aici in zece minute . a a in in in . .                0.000  0.091  0.750  0.263
+  119   he has a .                     el are un .                    el are o casa .                 0.000  0.376  0.500  0.680
+  120   i always liked characters more intotdeauna mi-au placut mai m imi intotdeauna mai mult de ma  0.000  0.536  0.833  0.553
+  121   he didn't try to talk to her . el nu a incercat sa vorbeasca  el nu a venit sa sa sa cu ea .  0.000  0.319  0.333  0.744
+  122   my physics teacher doesn't car meu de fizica nu-i pasa daca . imi mei mei mei mei mei mei me  0.000  0.055  1.143  0.128
+  123   mckinley spent dollars .       mckinley a cheltuit trei milio el a facut de de .              0.000  0.078  0.700  0.359
+  124   i lost my son about a ago .    l-am pierdut pe fiul meu acum  mi-am pierdut masina pe o masi  0.000  0.322  0.778  0.367
+  125   do you speak klingon ?         vorbesti klingona ?            vorbesti engleza ?              0.000  0.446  0.333  0.667
+  126   i ate the red apples .         am mancat .                    am am terminat de . .           0.000  0.181  1.333  0.473
+  127   ! come here please !           hei ! vino aici , te rog !     pa te te ! ! ! !                0.000  0.068  0.875  0.263
+  128   i made my decision .           am luat o decizie .            mi-am pierdut cheile .          0.000  0.160  0.800  0.218
+  129   but you like it !              dar iti place aceasta !        te te te ! !                    0.000  0.050  0.800  0.200
+  130   i'm doing it myself .          o fac chiar eu .               eu sunt rau .                   0.000  0.103  0.800  0.436
+  131   i got accustomed to living alo m-am obisnuit sa traiesc singu am mers sa merg in . .          0.000  0.102  0.833  0.312
+  132   call on us in case of any diff daca probleme .                in de in in in . .              0.000  0.039  2.000  0.216
+  133   german are cold .              din germania sunt reci .       marile sunt sunt in . .         0.000  0.184  0.800  0.370
+  134   it had snowed .                a nins .                       a nins nins .                   0.000  0.687  0.333  0.880
+  135   he himself on a .              si-a tinut echilibrul pe un .  el a intrat un o . .            0.000  0.107  1.000  0.312
+  136   mary is very to the little gir mary s-a foarte tare de fetita mary este foarte de de la . .   0.000  0.268  0.500  0.500
+  137   i'm going to move to paris in  o sa ma mut in paris in .      sunt in in in in in .           0.000  0.149  0.625  0.395
+  138   bless you .                    sanatate !                     te iubesc .                     0.000  0.076  1.500  0.000
+  139   lovely day , isn't it ?        frumoasa zi , nu-i asa ?       intins , , nu-i asa ?           0.508  0.420  0.333  0.667
+  140   he built an to study the .     el a un pentru a studia .      el a un sa sa o o . .           0.000  0.200  0.714  0.512
+  141   do i know him ?                il stiu ?                      il il ?                         0.000  0.131  0.333  0.667
+  142   no one knew how to answer the  niciunul nu a stiut sa raspund nimeni nu a putut sa sa sa .    0.000  0.167  0.556  0.466
+  143   allow me to .                  sa .                           lasa-ma sa sa . .               0.000  0.246  1.500  0.619
+  144   melanie thinks that it's going melanie crede ca va ploua .    melanie ca ca va fi . .         0.000  0.399  0.500  0.624
+  145   it depends on you .            e alegerea ta .                ninge pe . .                    0.000  0.075  0.750  0.250
+  146   mary is studying french now ,  mary invata franceza acum , nu mary este , , , nu-i asa ?      0.366  0.318  0.375  0.625
+  147   i thought that i saw someone i am crezut ca am vazut pe cinev am ca am fost ca am . .         0.000  0.153  0.556  0.466
+  148   no one seemed to hear .        nimeni nu parea sa auda .      nimeni nu a putut sa . .        0.000  0.384  0.500  0.624
+  149   i can't so many of these .     nu pot asa de multe din astea  nu pot pot de de de de de de .  0.000  0.178  0.750  0.454
+  150   give me the microphone .       dati-mi microfonul .           da-mi microfonul .              0.000  0.787  0.333  0.667
+  151   i know almost nothing about it nu stiu aproape nimic despre a nu stiu asta asta asta .        0.000  0.290  0.429  0.607
+  152   a few people have two cars .   cativa oameni au doua masini . un a a a a de . .               0.000  0.068  1.167  0.147
+  153   can it be in another way ?     poate fi intr-un alt mod ?     poate poate fi in in in in ?    0.000  0.385  0.833  0.440
+  154   i did the same thing three yea am facut acelasi lucru acum tr am am in de ani de ani .        0.000  0.121  0.625  0.375
+  155   never write the words and in g niciodata sa nu cuvinte de si  niciodata niciodata niciodata   0.000  0.270  0.800  0.288
+  156   do you eat well ?              te cum trebuie ?               mananci bine ?                  0.000  0.092  0.750  0.279
+  157   children need not know every o copii nu trebuie sa stie fieca nu de nu au de de a a de de .   0.000  0.076  1.000  0.204
+  158   i bet my bottom dollar he is i sunt sigur ca el e .           mi-am ca ca el este ca el este  0.000  0.210  1.333  0.373
+  159   no one knows the answer .      nimeni nu stie raspunsul .     nimeni nu a renutat .           0.000  0.347  0.400  0.600
+  160   i was slightly surprised .     am fost putin surprinsa .      am fost fost . .                0.000  0.227  0.400  0.600
+  161   i can understand , but i can't inteleg dar nu o pot vorbi .   pot pot pot , dar nu pot , dar  0.000  0.204  1.000  0.486
+  162   he was coerced into helping th el a fost fortat sa-i ajute pe el a fost de de de . .          0.000  0.243  0.500  0.500
+  163   i like traveling .             imi place sa calatoresc .      imi place sa citesc .           0.000  0.571  0.200  0.800
+  164   hi . how are you doing ?       salut , ce faci ?              buna , ce faci ?                0.669  0.547  0.200  0.800
+  165   i don't have a cat .           n-am pisica .                  nu am nicio .                   0.000  0.142  1.000  0.293
+  166   i didn't know that .           nu stiam asta .                nu am nimic .                   0.000  0.118  0.500  0.500
+  167   is a country .                 este o tara musulmana .        maja este o o de . .            0.000  0.198  0.800  0.515
+  168   nothing .                      nimic .                        nu .                            0.000  0.062  0.500  0.500
+  169   quickly .                      rapid .                        nimeni a a o . .                0.000  0.071  2.500  0.275
+  170   everyone is to abide by the es este de asteptat ca toata lume toti este sa sa sa invete pent  0.000  0.156  0.917  0.259
+  171   our problems are nothing to he probleme noastre sunt mici pe  vaca noastra a fost de de de a  0.000  0.174  1.000  0.106
+  172   , said tom with a smile .      - buna dimineata , a zis tom c dupa ce a fost tom , tom cu .   0.000  0.179  0.700  0.400
+  173   do you speak ?                 vorbiti ?                      vorbesti suedeza ?              0.000  0.269  1.000  0.415
+  174   i feel happy when i'm with you ma simt fericit cand sunt cu t ma simt cu cu cu tine cu tine   0.000  0.375  0.500  0.595
+  175   mary sat on her bed .          mary statea pe ei .            mary a facut pe mary .          0.000  0.193  0.600  0.555
+  176   created the world .            a creat lumea .                a a fost . .                    0.000  0.060  0.750  0.454
+  177   , he's achieved some pretty go in ultima vreme el a niste des hartia , , , , este este de de  0.000  0.188  0.800  0.200
+  178   if i were to tell you all i kn fi sa-ti spun tot ce stiu , te daca imi pare daca , , dar , d  0.000  0.074  1.111  0.196
+  179   look at that big dog .         priveste la cainele ala mare . uita-te a va de . .             0.000  0.089  0.833  0.167
+  180   i think , therefore i am .     , .                            cred ca , sunt sunt .           0.000  0.069  2.000  0.550
+  181   he fell backward .             el a cazut pe .                el a facut .                    0.000  0.215  0.400  0.654
+  182   i don't know what you mean .   nu stiu ce vrei sa spui .      nu stiu ce ce .                 0.000  0.380  0.429  0.647
+  183   i'm going to the market ; do y ma duc la piata ; ai nevoie de sunt voi daca , sa sa ?         0.000  0.111  0.900  0.114
+  184   i am to be a part of this proj sunt sa fac parte din acest .  eu sa sa fiu o o de de asta .   0.000  0.151  1.143  0.243
+  185   did you my letter ?            ai primit scrisoarea mea ?     ai mancat deja ? ?              0.000  0.107  0.600  0.400
+  186   i'll go tell her .             merg sa-i spun .               voi voi sa ma . .               0.000  0.093  1.250  0.207
+  187   go jump in the .               du-te sa sari in .             du-te a in in .                 0.000  0.313  0.400  0.600
+  188   my nickname is tom .           porecla mea este tom .         numele meu este tom .           0.000  0.399  0.400  0.600
+  189   i was terrified .              am fost .                      am fost . .                     0.000  0.952  0.333  0.880
+  190   his grandmother looks .        bunica lui arata .             lui lui a murit .               0.000  0.180  0.750  0.454
+  191   let's talk in order not to the sa pentru a nu .               sa sa sa sa sa sa in in sa sa   0.000  0.083  2.000  0.254
+  192   does that sound ?              asta iti suna cunoscut ?       asta asta ? ?                   0.000  0.135  0.600  0.436
+  193   do you really think tom is ill chiar crezi ca tom este ?      crezi ca tom este tom ?         0.537  0.678  0.333  0.833
+  194   most accidents happen within 1 majoritatea au loc la cel mult cele cele mai de de de de de d  0.000  0.078  0.917  0.161
+  195   it's a pity when somebody .    e pacat cand cineva .          este o o o o o . .              0.000  0.042  1.400  0.161
+  196   all men have equal rights .    toti oamenii sunt in .         toate toate au au au . .        0.000  0.103  1.200  0.172
+  197   does he have a son ?           are un fiu ?                   are o ? ?                       0.000  0.151  0.500  0.500
+  198   i have a headache .            ma doare capul .               am o pisica .                   0.000  0.109  0.750  0.250
+  199   it's an heirloom . been in my  este o mostenire de familie .  este o o de de pentru ca pentr  0.000  0.158  0.692  0.410
+  200   i feel very .                  sunt foarte .                  imi place foarte foarte .       0.000  0.427  1.000  0.524
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Total propozitii: 500
+  Metrica       Medie
+  --------------------
+  BLEU         0.0166
+  chrF         0.2398
+  TER          0.7465  (mai mic = mai bun)
+  ROUGE-L      0.4411

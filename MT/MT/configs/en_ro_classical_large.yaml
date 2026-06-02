@@ -1,0 +1,26 @@
+experiment:
+  lang: en_ro
+  model: classical
+
+data:
+  train_split: 0.80
+  val_split:   0.10
+  max_len:     15
+
+model:
+  embed_dim:  64
+  hidden_dim: 128
+  n_qubits:   6       # ignorat
+  n_q_layers: 3       # ignorat
+  attn_dim:   128
+  dropout:    0.2
+
+training:
+  epochs:                  120
+  batch_size:              32
+  lr:                      0.0008
+  teacher_forcing_ratio:   0.5
+  clip_grad:               1.0
+  patience:                10
+  lr_factor:               0.5
+  seed:                    42

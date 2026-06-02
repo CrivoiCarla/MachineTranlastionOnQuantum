@@ -1,0 +1,24 @@
+src,ref,hyp,bleu,chrf,ter,rouge_l
+we have a dog,nous avons un chien,nous avons un chien,1.0,1.0,0.0,1.0
+she has a dog,elle a un chien,elle a un chien,1.0,1.0,0.0,1.0
+i see a dog,je vois un chien,je vois un chien,1.0,1.0,0.0,1.0
+i have a book,je ai un livre,je ai un livre,1.0,1.0,0.0,1.0
+he is free,il est libre,il est libre,1.0,1.0,0.0,1.0
+i am free,je suis libre,je suis libre,1.0,1.0,0.0,1.0
+you are happy,tu es heureux,tu es heureux,1.0,1.0,0.0,1.0
+he sees a cat,il voit un chat,il voit un chat,1.0,1.0,0.0,1.0
+we like music,nous aimons la musique,nous aimons la musique,1.0,1.0,0.0,1.0
+he is good,il est bon,il est bon,1.0,1.0,0.0,1.0
+she reads a dog,elle lit un chien,elle lit un chien,1.0,1.0,0.0,1.0
+she paris,elle aime paris,elle a a paris,0.0,0.4498,0.6667,0.5865
+they like a cat,ils aiment un chat,ils aiment un chat,1.0,1.0,0.0,1.0
+she is tired,elle est fatigue,elle est fatigue,1.0,1.0,0.0,1.0
+they read a cat,ils lisent un chat,ils lisent un chat,1.0,1.0,0.0,1.0
+we are hungry,nous sommes affame,nous sommes affame,1.0,1.0,0.0,1.0
+i have water,je ai de l eau,je ai de l eau,1.0,1.0,0.0,1.0
+i see water,je vois de l eau,je vois de l eau,1.0,1.0,0.0,1.0
+i eat a book,je mange un livre,je mange un livre,1.0,1.0,0.0,1.0
+they read a dog,ils lisent un chien,ils lisent un chien,1.0,1.0,0.0,1.0
+i am good,je suis bon,je suis bon,1.0,1.0,0.0,1.0
+she is young,elle est jeune,elle est jeune,1.0,1.0,0.0,1.0
+we read a cat,nous lisons un chat,nous lisons un chat,1.0,1.0,0.0,1.0

@@ -1,0 +1,26 @@
+experiment:
+  lang: tatoeba_en_fr
+  model: quantum
+
+data:
+  train_split: 0.80
+  val_split:   0.10
+  max_len:     15
+
+model:
+  embed_dim:  128
+  hidden_dim: 256
+  n_qubits:   6
+  n_q_layers: 3
+  attn_dim:   256
+  dropout:    0.3
+
+training:
+  epochs:                  150
+  batch_size:              64
+  lr:                      0.0005
+  teacher_forcing_ratio:   0.5
+  clip_grad:               1.0
+  patience:                12
+  lr_factor:               0.5
+  seed:                    42

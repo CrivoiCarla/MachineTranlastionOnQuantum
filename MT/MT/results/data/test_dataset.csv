@@ -1,0 +1,24 @@
+Source (EN),Target (FR),Translation (Pred)
+we have a dog,<sos> nous avons un chien <eos>,nous avons un chien
+she has a dog,<sos> elle a un chien <eos>,elle a un chien
+i see a dog,<sos> je vois un chien <eos>,je vois un chien
+i have a book,<sos> je ai un livre <eos>,je ai un livre
+he is free,<sos> il est libre <eos>,il est libre
+i am free,<sos> je suis libre <eos>,je suis affame
+you are happy,<sos> tu es heureux <eos>,tu es heureux
+he sees a cat,<sos> il voit un chat <eos>,il voit un chat
+we like music,<sos> nous aimons la musique <eos>,nous aimons la musique
+he is good,<sos> il est bon <eos>,il est bon
+she reads a dog,<sos> elle lit un chien <eos>,elle lit un chien
+she <unk> paris,<sos> elle aime paris <eos>,elle est bon
+they like a cat,<sos> ils aiment un chat <eos>,ils aiment un chat
+she is tired,<sos> elle est fatigue <eos>,elle est fatigue
+they read a cat,<sos> ils lisent un chat <eos>,ils lisent un chat
+we are hungry,<sos> nous sommes affame <eos>,nous sommes affame
+i have water,<sos> je ai de l eau <eos>,je ai de l eau
+i see water,<sos> je vois de l eau <eos>,je vois de l eau
+i eat a book,<sos> je mange un livre <eos>,je mange un livre
+they read a dog,<sos> ils lisent un chien <eos>,ils lisent un chien
+i am good,<sos> je suis bon <eos>,je suis bon
+she is young,<sos> elle est jeune <eos>,elle est jeune
+we read a cat,<sos> nous lisons un chat <eos>,nous lisons un chat

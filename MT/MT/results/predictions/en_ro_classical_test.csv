@@ -1,0 +1,24 @@
+src,ref,hyp,bleu,chrf,ter,rouge_l
+we have a dog,noi avem un caine,noi avem un caine,1.0,1.0,0.0,1.0
+she has a dog,ea are un caine,ea are un caine,1.0,1.0,0.0,1.0
+i see a dog,eu vad un caine,eu vad un caine,1.0,1.0,0.0,1.0
+i have a book,eu am o carte,eu am o carte,1.0,1.0,0.0,1.0
+he is free,el este liber,el este liber,1.0,1.0,0.0,1.0
+i am free,eu sunt liber,eu sunt liber,1.0,1.0,0.0,1.0
+you are happy,tu esti fericit,tu esti fericit,1.0,1.0,0.0,1.0
+he sees a cat,el vede o pisica,el vede o pisica,1.0,1.0,0.0,1.0
+we like music,noi ne place muzica,noi ne place muzica,1.0,1.0,0.0,1.0
+he is good,el este bun,el este bun,1.0,1.0,0.0,1.0
+she reads a dog,ea citeste un caine,ea citeste un caine,1.0,1.0,0.0,1.0
+she bucharest,ea,ea bea gata,0.0,0.1708,2.0,0.5495
+they like a cat,ei le place o pisica,ei le place o pisica,1.0,1.0,0.0,1.0
+she is tired,ea este obosit,ea este obosit,1.0,1.0,0.0,1.0
+they read a cat,ei citesc o pisica,ei citesc o pisica,1.0,1.0,0.0,1.0
+we are hungry,noi suntem flamand,noi suntem flamand,1.0,1.0,0.0,1.0
+i have water,eu am apa,eu am apa,1.0,1.0,0.0,1.0
+i see water,eu vad apa,eu vad apa,1.0,1.0,0.0,1.0
+i eat a book,eu mananc o carte,eu mananc o carte,1.0,1.0,0.0,1.0
+they read a dog,ei citesc un caine,ei citesc un caine,1.0,1.0,0.0,1.0
+i am good,eu sunt bun,eu sunt bun,1.0,1.0,0.0,1.0
+she is young,ea este tanar,ea este tanar,1.0,1.0,0.0,1.0
+we read a cat,noi citim o pisica,noi citim o pisica,1.0,1.0,0.0,1.0

@@ -1,0 +1,26 @@
+experiment:
+  lang: tatoeba_en_fr
+  model: quantum
+
+data:
+  train_split: 0.80
+  val_split:   0.10
+  max_len:     10     # filtreaza propozitii scurte din Tatoeba
+
+model:
+  embed_dim:  64
+  hidden_dim: 128
+  n_qubits:   4
+  n_q_layers: 2
+  attn_dim:   128
+  dropout:    0.2
+
+training:
+  epochs:                  100
+  batch_size:              32
+  lr:                      0.001
+  teacher_forcing_ratio:   0.5
+  clip_grad:               1.0
+  patience:                8
+  lr_factor:               0.5
+  seed:                    42

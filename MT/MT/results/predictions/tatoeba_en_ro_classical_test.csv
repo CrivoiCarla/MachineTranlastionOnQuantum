@@ -1,0 +1,501 @@
+src,ref,hyp,bleu,chrf,ter,rouge_l
+i would go to the movies if i had the time .,merg la film daca am timp .,as merge la film daca ma fi .,0.0,0.5184,0.5714,0.5398
+he knows very well how to deceive people .,el stie foarte bine cum sa oamenii .,el nu foarte foarte sa sa insele .,0.0,0.2804,0.5,0.5
+houses were up the .,erau de-a lungul autostrazii .,nori a a fost in mijlocul . .,0.0,0.1138,1.4,0.1605
+i suppose you are right .,presupun ca ai dreptate .,te iubesc ca sunt .,0.0,0.1453,0.8,0.4
+drive !,condu !,excelent !,0.0,0.0758,0.5,0.5
+again .,din nou .,este .,0.0,0.0253,0.6667,0.3861
+he ate the apple .,el a mancat marul .,el a sosit pe . .,0.0,0.0962,0.6,0.5545
+i am not .,nu sunt .,nu sunt sunt .,0.0,0.7762,0.3333,0.8798
+i noticed a change .,am observat o .,am fost o . .,0.0,0.1682,0.5,0.6803
+i want to go to new york .,vreau sa merg la new york .,vreau sa ma duc la culcare .,0.0,0.3357,0.5714,0.5714
+i'm sorry i was rude to you .,imi pare rau ca am fost nepoliticos cu tine .,imi pare rau ca am sa te . .,0.418,0.4032,0.4,0.6256
+he's just an ordinary student .,el este doar un student obisnuit .,el a un un bebelus .,0.0,0.1058,0.5714,0.4552
+i should head out .,trebuie sa plec .,imi place sa . .,0.0,0.1521,0.75,0.4535
+it's a design flaw .,este o greseala de .,este o chestiune de .,0.0,0.2758,0.2,0.8
+does it sound good to you ?,e bine asa ?,e iti apartine ?,0.0,0.1783,0.5,0.5
+it's useless to keep on thinking any more .,e inutil sa mai gandesc .,este timpul sa sa mai mai mai mult .,0.0,0.2338,1.0,0.415
+one year has twelve months .,un an are douasprezece luni .,dumnezeu a creat in . .,0.0,0.1482,0.8333,0.1667
+can you estimate its value ?,ii poti ?,poti sa dai ? ?,0.0,0.3188,1.3333,0.5236
+stone no is a .,o piatra care se nu prinde e un .,oamenii noastra a fost o este este un . .,0.0,0.2003,0.8889,0.3188
+he asked the lady standing next to him some questions .,el i-a pus niste intrebari doamnei care statea langa el .,el a decis sa-si sa-si sa a a .,0.0,0.0872,0.8182,0.1965
+he's very straightforward .,el este foarte cinstit .,el este foarte sexy .,0.0,0.5748,0.2,0.8
+nobody was home .,nu era nimeni acasa .,nimeni nu a fost . .,0.0,0.2978,0.8,0.3697
+i guess you are right .,cred ca ai dreptate .,ma intreb de ce .,0.0,0.1358,0.8,0.2
+i agree to go with him .,sunt de acord sa merg cu el .,am cu de acord cu el .,0.0,0.4007,0.5,0.6587
+do you have any books to read ?,ai carti de citit ?,ai vreo vreo de la ?,0.0,0.1016,0.6,0.5545
+i know now .,stiu acum .,stiu acum .,1.0,1.0,0.0,1.0
+i won't ask you anything else today .,nu te voi mai intreba nimic altceva azi .,nu pot sa te tu astazi .,0.0,0.119,0.7778,0.3667
+i don't know how to say it .,nu stiu cum sa o spun .,nu stiu ce sa asta .,0.0,0.3598,0.4286,0.607
+don't mislead me .,nu ma duce pe .,nu ma insela .,0.0,0.1988,0.4,0.6536
+he is in touch with all kinds of people .,el tine legatura cu tot felul de oameni .,el este in de de de de de .,0.0,0.095,0.6667,0.3333
+it's snowing today .,ninge azi .,astazi astazi .,0.0,0.2092,0.6667,0.3333
+i will overlook your this time .,"de data asta , voi trece cu vederea ta .",voi voi uita de de acest acest lucru .,0.0,0.2037,0.9,0.2085
+his is a bad omen for the future .,lui este un semn rau pentru viitor .,tinta lui este un om pentru mare . .,0.0,0.4254,0.625,0.5945
+i thought tom was nice .,am crezut ca tom era bun .,credeam ca tom a facut .,0.0,0.2833,0.5714,0.4552
+one for all and all for one .,toti pentru unul si unul pentru toti .,o o a si pentru pentru .,0.0,0.3311,0.625,0.3952
+it's just a .,este doar un .,este o o o .,0.0,0.2116,0.75,0.4535
+i haven't forgotten .,nu am uitat .,nu am baut .,0.0,0.2791,0.25,0.75
+it has a flaw .,are un defect .,a o o .,0.0,0.0321,0.75,0.25
+", look , a !","hei , uite , o cu trei capete !","in , , , , o o un an !",0.0,0.0639,0.6667,0.4251
+i don't like people at me .,nu-mi place ca oamenii sa se uite la mine .,nu ma simt de mine ma mine .,0.0,0.1982,0.8,0.2179
+i found the new magazine very interesting .,noua revista mi s-a parut foarte interesanta .,am avut pe pe care . .,0.0,0.0881,0.875,0.1317
+a is not a bird any more than a fish is .,un nu e pasare mai mult decat este peste .,o un nu este un loc mai mai decat decat este .,0.0,0.468,0.7,0.5545
+many happy returns to all who bear the name of a flower !,la multi ani tuturor celor ce poarta nume de floare !,multi de multi de la multi de de de un an !,0.0,0.2144,0.9091,0.3506
+i promise i won't do this again .,promit ca nu voi mai face asta .,nu pot pot pot mai asta asta .,0.0,0.2109,0.625,0.5
+i felt very happy .,m-am simtit foarte fericita .,m-am foarte foarte mult .,0.0,0.3226,0.4,0.6
+he is .,este .,el este . .,0.0,0.6796,1.0,0.7093
+cars are in strong .,e o mare pentru de .,bicicletele sunt sunt in in de . .,0.0,0.1275,1.0,0.2933
+is that a bus or a car ?,asta e un autobuz sau o masina ?,este o o cravata un noua ?,0.0,0.1404,0.875,0.2635
+he's away .,el e plecat .,el este . .,0.0,0.1649,0.5,0.5
+general failed to any indians .,a in a cel putin un .,dan a fost sa sa sa de la dezvoltarea .,0.0,0.0844,1.1429,0.243
+"mary said that she plays the , too .",mary a spus ca si ea canta la .,mary a spus ca a pe care . .,0.3156,0.4679,0.4444,0.5556
+i doubt the truth of his .,ma indoiesc de adevarul .,am primit de de de .,0.0,0.1187,0.8,0.3697
+"in winter , night quickly .","iarna , noapte vine devreme .",in columbia de de . .,0.0,0.1215,0.8333,0.1667
+i have too many things on my mind these days .,am prea multe lucruri in minte zilele astea .,am citit de de de de de de de .,0.0,0.0737,0.8889,0.2125
+i really spoke too .,chiar am vorbit prea .,am vazut ca am fost de . .,0.0,0.1212,1.2,0.3211
+i go to visit my friend in the hospital every other day .,o sa-mi vizitez prietenul la spital o data la doua zile .,am sa sa ma in in in in fiecare zi . .,0.0,0.0992,0.9167,0.0833
+i was if you were going to show up today .,ma daca ai de gand sa apari azi .,daca as fi fi sa sa sa sa fie astazi .,0.0,0.2365,1.0,0.3055
+i felt attracted to him .,m-am simtit atras de el .,am simtit cu el .,0.0,0.3901,0.5,0.5367
+"for the time being , we must give him the benefit of the doubt .","pentru moment , trebuie sa-i prezumtia de nevinovatie .","pentru , , , , trebuie sa de nevinovatie .",0.0,0.5557,0.5556,0.6376
+i hate dismissive people .,urasc oamenii .,urasc voi de .,0.0,0.2778,0.6667,0.5865
+i hope your plan will work out .,sper ca planul tau sa .,sper ca va va de . .,0.0,0.2567,0.6667,0.468
+diligence is the mother of good fortune .,harnicia este mama norocului .,penitenta este este unul dintre buna .,0.0,0.1709,1.0,0.3437
+i think i have a theory about that .,cred ca am o despre acel lucru .,cred ca am o o despre asta .,0.4111,0.544,0.375,0.75
+i'm studying .,invat .,mi-e aproape . .,0.0,0.0676,1.5,0.3547
+"he's so stupid , i i can't stand him .","e atat de prost , iti jur ca nu il suport .","in de , , nu nu nu nu pot sa .",0.0,0.1082,0.6667,0.3451
+let's unearth the .,hai sa scoatem .,hai sa scoatem cartofii .,0.0,0.793,0.25,0.9071
+i would rather than steal .,mai bine mor de foame decat sa fur .,as fi mai mult decat de tine .,0.0,0.2294,0.7778,0.3492
+a child the fire .,un copil ars se teme de foc .,un un a a zburat la . .,0.0,0.0729,0.75,0.25
+i think i've understood .,cred ca am inteles .,cred ca am . .,0.0,0.4479,0.2,0.8
+can this car go any faster ?,poate masina asta sa mearga mai repede ?,pot sa ma sa inca in ? ?,0.0,0.1428,0.75,0.25
+i can give it a shot .,pot sa incerc .,pot sa o o . .,0.0,0.2673,0.75,0.6224
+he's always changing his mind .,el intotdeauna se .,el este intotdeauna de de . .,0.0,0.6332,1.0,0.5737
+i'm staying at that hotel .,stau la acela .,sunt saturat de acest . .,0.0,0.1644,1.25,0.2075
+everyone is at us .,toti se uita la noi .,toti este este cu buna .,0.0,0.1776,0.6667,0.3333
+i will shoot him .,o sa-l impusc .,voi voi astepta .,0.0,0.0806,0.75,0.25
+i think my living with you has your way of living .,cred ca meu cu tine ti-a modul de viata .,cred ca mama cu timpul sa te de de de de .,0.0,0.2946,0.7,0.4621
+"my name is , but please call me jim .",numele meu este dar te rog sa imi zici jim .,"numele meu este , , , dar este doar .",0.0,0.4384,0.6364,0.4721
+i'll ask when the train will get in .,voi intreba cand va ajunge trenul .,voi voi uita pe pe pe in in .,0.0,0.1107,1.0,0.2558
+i think it's time for me to get a job .,cred ca e vremea pentru mine sa-mi iau o slujba .,cred ca e timpul pentru mine sa o o .,0.0,0.4314,0.3636,0.661
+"either he is to blame , or i am .","fie el e de vina , fie eu sunt .","este este ca sa , , dar . .",0.0,0.0908,0.8,0.2085
+!,respira !,felicitari !,0.0,0.0969,0.5,0.5
+i with my sister .,m-am sfatuit cu sora mea .,am avut cu cu mea .,0.0,0.1858,0.5,0.5
+he looks old for his age .,el arata pentru varsta lui .,el si-a dat pentru pentru lui .,0.0,0.3083,0.5,0.624
+i can't judge .,nu pot distanta .,nu pot pot mult .,0.0,0.2389,0.5,0.6803
+everyone is regardless of nationality .,"toata lumea , indiferent de nationalitate , este .",toti este unul dintre de oameni .,0.0,0.1818,0.7778,0.2445
+a tall man came up to me .,un barbat inalt a venit la mine .,un un de de pentru pentru mine .,0.0,0.1676,0.625,0.375
+i just can't get along with him .,pur si simplu nu ma inteleg cu el .,nu pot ca nu am cu cu el .,0.0,0.1715,0.5556,0.4444
+our legs touched .,picioarele noastre s-au atins .,tevile noastre de . .,0.0,0.3115,0.6,0.4
+"in our culture , we can't be married to two women at once .","in cultura noastra , nu ne putem casatori cu doua deodata .","in in in , , nu se va sa sa la in . .",0.0,0.0974,0.8333,0.312
+i will do everything in my power .,voi face tot ce imi sta in putere .,te sa locuiesc in in . .,0.0,0.1064,0.7778,0.2445
+i'll put some salt in the .,voi pune niste sare in .,voi voi in in in in . .,0.0,0.1497,0.8333,0.4399
+i'd love to go with you .,mi-ar placea sa merg cu tine .,mi-ar placea sa cu cu tine .,0.0,0.7024,0.1429,0.8571
+did you tell tom how much fun you had ?,i-ai spus lui tom cat de mult te-ai ?,ai spus ca tom sa va sa ? ?,0.0,0.2209,0.6667,0.3333
+i'd like to talk to you on skype if you don't mind .,as vrea sa vorbesc cu tine pe skype daca nu te deranjeaza .,as vrea sa sa te ajut sa te ajut .,0.0,0.2064,0.6154,0.4248
+i hope i can convince tom to help us .,sper ca il pot pe tom sa ne ajute .,pot sa ma tom tom tom sa .,0.0,0.1835,0.7,0.4357
+"in japan , the new school year in april .",in japonia noul an incepe in aprilie .,in in in in din de in care de de in in in .,0.0,0.1593,1.375,0.2868
+he seems to be rich .,pare sa fie bogat .,el va sa fie .,0.0,0.2353,0.6,0.6
+are you sure you can the responsibility ? there's lots of work involved .,esti sigur ca poti face fata ? asta foarte mult munca .,te esti sigur ca esti sa de de de de de de . .,0.0,0.259,0.8333,0.312
+how did you come up with this crazy idea ?,cum ti-a venit aceasta idee ?,cum poti sa cu asta ?,0.0,0.1769,0.6667,0.3333
+how long is the ?,cat este de lung ?,cat de este este mai de una ? ?,0.0,0.266,1.0,0.6025
+"if you can read this , it means that you can speak one language !",daca poti sa asta inseamna ca poti sa vorbesti o limba straina .,"daca te poti , , , te sa te rog !",0.0,0.1136,0.8462,0.2463
+i'll lend it to you .,voi imprumuta .,voi voi sa te cunosc .,0.0,0.1368,1.3333,0.4729
+it's been an eye-opening experience .,a fost o experienta care mi-a deschis ochii .,a fost o experienta revelatoare .,0.3259,0.4592,0.4444,0.6435
+he a stone at the dog .,el a cu o piatra in caine .,el a un un de de . .,0.0,0.1101,0.625,0.375
+how did the traffic accident happen ?,cum s-a produs accidentul de ?,cum a fost de a fost ? ?,0.0,0.1156,1.0,0.4399
+it's raining again .,ploua .,este este . .,0.0,0.0245,1.5,0.3547
+!,maxim !,felicitari !,0.0,0.0714,0.5,0.5
+i'm so fat .,sunt asa de gras .,sunt obosit . .,0.0,0.1577,0.6,0.4357
+education in this world disappoints me .,educatia in lume ma dezamageste .,mama ei de acest mine .,0.0,0.1826,0.8333,0.1667
+he gave me what money he had with him .,mi-a dat ce bani avea la el .,el m-a fortat sa sa vorbeasca cu el .,0.0,0.1806,0.875,0.2378
+nothing can stop us .,nimic nu ne poate opri .,poate poate poate in . .,0.0,0.2474,0.8333,0.3333
+i asked tom if he could have it ready by 2 :30 .,l-am intrebat pe tom daca el o poate avea gata pana la 2 .,sper ca tom ar fi fi sa sa fie in curand .,0.0,0.1036,0.8571,0.1517
+i saw tom up the .,l-am vazut pe tom pe .,am vazut ca tom a fost de . .,0.0,0.3723,1.0,0.415
+i just took a shower .,tocmai am facut un dus .,am am o o scrisoare .,0.0,0.1097,0.6667,0.3333
+help me for just a minute .,doar pentru un minut .,da-mi sa ma un un . .,0.0,0.1167,1.0,0.3437
+article 6 . the president shall preside at all meetings .,articolul 6 . presedintele va conduce toate .,articolul de vor si si sunt . .,0.0,0.2632,0.75,0.375
+i saw you working and i didn't bother you .,vazut si nu deranjat .,am spus ca nu nu am am ai .,0.0,0.111,1.4,0.3012
+he'll be along in ten minutes .,el va fi aici in zece minute .,a fi fi in in in . .,0.0,0.1386,0.625,0.375
+he has a .,el are un .,el are un . .,0.6687,0.9617,0.25,0.9071
+i always liked characters more .,intotdeauna mi-au placut mai mult .,eu voi fi mai mult de de de . .,0.0,0.2297,1.1667,0.3927
+he didn't try to talk to her .,el nu a incercat sa vorbeasca cu ea .,nu a venit sa sa vorbesc cu ea .,0.0,0.3699,0.4444,0.6667
+my physics teacher doesn't care if i skip classes .,meu de fizica nu-i pasa daca .,ma mei sunt sunt si nu sunt sunt . .,0.0,0.0819,1.2857,0.1215
+mckinley spent dollars .,mckinley a cheltuit trei milioane si jumatate de dolari .,jane a facut de de .,0.0,0.0897,0.7,0.3588
+i lost my son about a ago .,l-am pierdut pe fiul meu acum aproape un .,mi-am pierdut picioarele tara de ani .,0.0,0.3457,0.7778,0.2445
+do you speak klingon ?,vorbesti klingona ?,vorbiti engleza ?,0.0,0.2297,0.6667,0.3333
+i ate the red apples .,am mancat .,am avut picioarele pe . .,0.0,0.1369,1.3333,0.4729
+! come here please !,"hei ! vino aici , te rog !","pa pa , , ! ! ! !",0.0,0.0388,0.875,0.25
+i made my decision .,am luat o decizie .,mi-am pierdut umbrela .,0.0,0.1472,0.8,0.2179
+but you like it !,dar iti place aceasta !,"te iubesc , ! !",0.0,0.067,0.8,0.2
+i'm doing it myself .,o fac chiar eu .,sunt obosit .,0.0,0.0565,0.8,0.2392
+i got accustomed to living alone .,m-am obisnuit sa traiesc singura .,am nevoie de acord cu . .,0.0,0.0807,1.0,0.156
+call on us in case of any difficulties .,daca probleme .,in in in in in de de . .,0.0,0.0622,2.6667,0.1832
+german are cold .,din germania sunt reci .,deciziile sunt sunt sunt .,0.0,0.1941,0.6,0.4
+it had snowed .,a nins .,a nins . .,0.0,0.9326,0.3333,0.8798
+he himself on a .,si-a tinut echilibrul pe un .,el a intrat o casa de . .,0.0,0.103,1.1667,0.1466
+mary is very to the little girl .,mary s-a foarte tare de fetita aceea .,mary este foarte de pentru . .,0.0,0.2639,0.5,0.527
+i'm going to move to paris in .,o sa ma mut in paris in .,sunt sa sa in in in . .,0.0,0.1645,0.625,0.5
+bless you .,sanatate !,te !,0.0,0.1427,0.5,0.5
+"lovely day , isn't it ?","frumoasa zi , nu-i asa ?","nu , , nu-i asa ?",0.5081,0.4328,0.3333,0.6667
+he built an to study the .,el a un pentru a studia .,el a o o injectie pentru de . .,0.0,0.2977,0.7143,0.5115
+do i know him ?,il stiu ?,il il ?,0.0,0.1308,0.3333,0.6667
+no one knew how to answer the question .,niciunul nu a stiut sa raspunda la intrebare .,nimeni nu a putut sa sa viata la . .,0.0,0.1892,0.5556,0.5314
+allow me to .,sa .,lasa-ma sa sa .,0.0,0.2593,1.0,0.7093
+melanie thinks that it's going to rain .,melanie crede ca va ploua .,melanie a spus ca a sa . .,0.0,0.3027,0.8333,0.4399
+it depends on you .,e alegerea ta .,ninge cu tine .,0.0,0.0846,0.75,0.25
+"mary is studying french now , isn't she ?","mary invata franceza acum , nu-i asa ?","mary este mai de , , nu-i asa ?",0.3156,0.3257,0.5,0.5945
+i thought that i saw someone i knew .,am crezut ca am vazut pe cineva cunoscut .,am vazut ca am vazut am . .,0.0,0.3664,0.4444,0.5821
+no one seemed to hear .,nimeni nu parea sa auda .,nimeni nu a sa sa . .,0.0,0.4076,0.5,0.624
+i can't so many of these .,nu pot asa de multe din astea .,nu pot sa de de de de de de de de de .,0.0,0.2145,1.125,0.398
+give me the microphone .,dati-mi microfonul .,da-mi microfonul .,0.0,0.7875,0.3333,0.6667
+i know almost nothing about it .,nu stiu aproape nimic despre asta .,nu stiu nimic nimic despre asta .,0.4889,0.6455,0.1429,0.8571
+a few people have two cars .,cativa oameni au doua masini .,un miros a a o de a .,0.0,0.1027,1.1667,0.1466
+can it be in another way ?,poate fi intr-un alt mod ?,poate fi fi in in in ? ?,0.0,0.3256,0.8333,0.4399
+i did the same thing three years ago .,am facut acelasi lucru acum trei ani .,am avut in fiecare de ani de ani .,0.0,0.1526,0.75,0.3567
+never write the words and in german !,niciodata sa nu cuvinte de si de in germana !,o de a fost din de de a fost in japonia !,0.0,0.1499,0.9,0.3697
+do you eat well ?,te cum trebuie ?,vorbiti bine ?,0.0,0.0922,0.75,0.2785
+children need not know every of the family budget .,copii nu trebuie sa stie fiecare despre familiei .,oamenii nu nu nu mai de nu a de de de . .,0.0,0.1201,1.2222,0.188
+i bet my bottom dollar he is innocent .,sunt sigur ca el e .,mi-am ca mama mea este este este este .,0.0,0.1115,1.3333,0.2766
+no one knows the answer .,nimeni nu stie raspunsul .,nimeni nu a renutat . .,0.0,0.3432,0.6,0.5545
+i was slightly surprised .,am fost putin surprinsa .,am fost foarte . .,0.0,0.2307,0.4,0.6
+"i can understand , but i can't speak it .",inteleg dar nu o pot vorbi .,"pot pot pot , dar nu pot sa . .",0.0,0.1987,1.0,0.4861
+he was coerced into helping the .,el a fost fortat sa-i ajute pe .,el a fost prin de de . .,0.0,0.2602,0.5,0.5
+i like traveling .,imi place sa calatoresc .,imi place sa citesc .,0.0,0.5707,0.2,0.8
+hi . how are you doing ?,"salut , ce faci ?","buna , ce faci ?",0.6687,0.5466,0.2,0.8
+i don't have a cat .,n-am pisica .,nu am o . .,0.0,0.0835,1.3333,0.2618
+i didn't know that .,nu stiam asta .,nu am asta .,0.0,0.5319,0.25,0.75
+is a country .,este o tara musulmana .,viata este o ramura de buna .,0.0,0.3198,0.8,0.5155
+nothing .,nimic .,nu .,0.0,0.0617,0.5,0.5
+quickly .,rapid .,parlamentul a fost . .,0.0,0.0794,2.0,0.3096
+everyone is to abide by the established rules .,este de asteptat ca toata lumea sa respecte stabilite de companie .,toti este cu de sa ne de de de de . .,0.0,0.1384,0.8333,0.4167
+our problems are nothing to hers .,probleme noastre sunt mici pe langa ale ei .,facilitatile noastra sunt de de de de . .,0.0,0.2585,0.7778,0.2222
+", said tom with a smile .","- buna dimineata , a zis tom cu un .","dupa de , , a cu cu o o .",0.0,0.0949,0.7,0.4
+do you speak ?,vorbiti ?,vorbesti suedeza ?,0.0,0.2686,1.0,0.415
+i feel happy when i'm with you .,ma simt fericit cand sunt cu tine .,ma simt de acord cu tine .,0.0,0.3577,0.375,0.6587
+mary sat on her bed .,mary statea pe ei .,mary a incaltat pe pe . .,0.0,0.254,0.8,0.5155
+created the world .,a creat lumea .,dumnezeu a nins . .,0.0,0.0937,0.75,0.4535
+", he's achieved some pretty good .",in ultima vreme el a niste destul de bune .,"in , , este este intotdeauna de de nu . .",0.0,0.1923,0.8,0.2882
+"if i were to tell you all i know , you would be amazed .","fi sa-ti spun tot ce stiu , te-ai .","daca imi pare daca , dar , dar voi fi . .",0.0,0.0973,1.1111,0.1955
+look at that big dog .,priveste la cainele ala mare .,uita-te de nu se intampla .,0.0,0.1309,0.8333,0.1667
+"i think , therefore i am .",", .","cred ca , sunt sunt .",0.0,0.0694,2.0,0.5495
+he fell backward .,el a cazut pe .,el a plecat .,0.0,0.2089,0.4,0.6536
+i don't know what you mean .,nu stiu ce vrei sa spui .,nu stiu ce ai . .,0.0,0.3946,0.4286,0.607
+i'm going to the market ; do you need anything ?,ma duc la piata ; ai nevoie de ceva ?,"sunt sa te ajut , te sa te ceva ?",0.0,0.1929,0.8,0.2
+i am to be a part of this project .,sunt sa fac parte din acest .,sunt destul sa fiu o de de asta .,0.0,0.2199,0.8571,0.3836
+did you my letter ?,ai primit scrisoarea mea ?,ai adus floricele ?,0.0,0.105,0.6,0.4357
+i'll go tell her .,merg sa-i spun .,voi voi voi sa-l . .,0.0,0.1171,1.25,0.2075
+go jump in the .,du-te sa sari in .,du-te a in in .,0.0,0.3133,0.4,0.6
+my nickname is tom .,porecla mea este tom .,numele meu este tom .,0.0,0.3987,0.4,0.6
+i was terrified .,am fost .,am fost . .,0.0,0.9515,0.3333,0.8798
+his grandmother looks .,bunica lui arata .,tatal lui a murit .,0.0,0.246,0.75,0.4535
+let's talk in order not to the baby .,sa pentru a nu .,sa sa servim in in care sa sa sa la . .,0.0,0.0995,2.0,0.2542
+does that sound ?,asta iti suna cunoscut ?,contine asta ?,0.0,0.1691,0.8,0.4784
+do you really think tom is illiterate ?,chiar crezi ca tom este ?,crezi ca tom este tom ?,0.5373,0.6777,0.3333,0.8333
+most accidents happen within 10 of your house .,majoritatea au loc la cel mult 10 distanta de casa ta .,oamenii de multe de oameni de oameni de de de ani .,0.0,0.117,0.8333,0.1667
+it's a pity when somebody .,e pacat cand cineva .,este o o dezbatere care este o . .,0.0,0.0896,1.6,0.1506
+all men have equal rights .,toti oamenii sunt in .,toate acele au au . .,0.0,0.0864,1.0,0.1848
+does he have a son ?,are un fiu ?,are o ? ?,0.0,0.1505,0.5,0.5
+i have a headache .,ma doare capul .,am o pisica .,0.0,0.1087,0.75,0.25
+it's an heirloom . been in my family for .,este o mostenire de familie . a fost in familia mea de .,este o persoana de de in care sa mai mult .,0.0,0.1945,0.6923,0.4105
+i feel very .,sunt foarte .,imi place foarte mult .,0.0,0.3672,1.0,0.5236
+give me the number .,dati-mi numarul .,da-mi microfonul .,0.0,0.2273,0.6667,0.3333
+i need to find a way out of this problem .,trebuie sa gasesc o din acesta problema .,trebuie sa sa o o de de asta .,0.0,0.3169,0.625,0.4756
+i could not come because of the rain .,nu am putut veni din cauza .,nu vreau sa nu a de de de .,0.0,0.1266,1.0,0.2558
+i am amazed at your audacity .,sunt de indrazneala ta .,sunt uimit de indrazneala ta .,0.5373,0.8576,0.2,0.9242
+i hate people who say that .,urasc oamenii care spun asta .,nu stiu ce de ce a fost .,0.0,0.1062,1.1667,0.1466
+he was hit by a car and died .,el a fost lovit de o masina si a murit .,a fost un un de de a fost un . .,0.0,0.1573,0.7273,0.4545
+i can't hear very well .,nu aud foarte bine .,nu pot sa bine bine .,0.0,0.3103,0.6,0.5545
+i have a heart .,am o inima .,am o pisica .,0.0,0.2109,0.25,0.75
+john is doing well at the office .,john se descurca bine la birou .,john este este cu cu la . .,0.0,0.1788,0.7143,0.4049
+my has a success .,meu are o de succes de .,tatal meu are o o de a . .,0.0,0.3393,0.5714,0.6394
+i cheese on bread .,am intins branza pe paine .,am ars cuvantul . .,0.0,0.0983,0.6667,0.3578
+"don't forget to do your homework , ?","nu uita sa-ti faci tema , bine ?","nu nu sa te ta , nu-i ? ?",0.0,0.1369,0.75,0.3567
+but the is .,dar este .,o este este este mai . .,0.0,0.2215,1.6667,0.4311
+i am very curious .,sunt foarte .,sunt foarte curioasa .,0.0,0.7498,0.3333,0.8798
+my father got married in his twenties .,tatal meu s-a casatorit cand avea douazeci si ceva de ani .,tatal meu a murit in in fiecare de . .,0.0,0.2255,0.6667,0.3578
+fatal errors arise from carelessness .,erorile apar din .,toate noastra de de de de . .,0.0,0.0915,1.75,0.1773
+"i you 3 ,000 yen .",iti 3 .000 de yeni .,te iubesc ca ai sa . .,0.0,0.0768,1.0,0.156
+i agree with you completely .,sunt intru totul de acord cu tine .,sunt de acord cu tine cu tine .,0.455,0.5769,0.5,0.75
+did you know that ?,stiai asta ?,ai prevazut asta ?,0.0,0.3258,0.6667,0.5865
+did you miss me ?,ti-a fost dor de mine ?,ai prevazut ? ?,0.0,0.0595,0.8333,0.193
+here comes the bus !,iata autobuzul !,ninge de din ! !,0.0,0.0245,1.3333,0.2618
+don't bring on any more shame .,nu mai multa rusine .,nu lasa nimic in fiecare . .,0.0,0.1792,1.0,0.3437
+i went to europe before the war .,am fost in europa inainte de razboi .,am avut sa sa vizitez la .,0.0,0.0957,0.75,0.2635
+!,felicitari !,felicitari !,1.0,1.0,0.0,1.0
+he fainted in the of his speech .,a lesinat in mijlocul discursului sau .,el a in in de sau .,0.0,0.1235,0.5714,0.5714
+let me you on your in the .,dati-mi sa va pentru dumneavoastra in .,lasa-ma sa te ajut ta ta ta in in . .,0.0,0.1593,1.1429,0.3472
+i wasn't afraid .,nu mi-a fost frica .,nu am baut .,0.0,0.0922,0.6,0.4357
+it took me a long time to get used to the noise .,mi-a luat mult timp sa ma cu .,ar putea sa sa sa sa sa sa la . .,0.0,0.0876,1.125,0.2167
+check your .,verifica-ti !,verifica-ti lista .,0.0,0.8049,1.0,0.415
+cool !,misto !,maxim !,0.0,0.0833,0.5,0.5
+i had to protect them .,trebuia sa-i .,am nevoie sa merg .,0.0,0.107,1.3333,0.2618
+dan was quickly identified by the police .,dan a fost rapid de catre politie .,dan a fost fost de de cauza .,0.0,0.3245,0.375,0.625
+listen to me !,!,lasa-ma sa ma !,0.0,0.0521,3.0,0.4485
+could you give this to tom ?,ai putea sa-i dai asta lui tom ?,ai putea sa-l conduci pe tom pe tom ?,0.0,0.4178,0.625,0.4756
+hold the .,tine !,tine-te de .,0.0,0.3531,1.5,0.0
+i'd rather stay at home .,prefer sa stau in casa .,as placea sa ma acasa .,0.0,0.2158,0.8333,0.3333
+he said that he wanted to .,el a spus ca dorea sa se lupte .,el a recunoscut ca el sa sa . .,0.0,0.2145,0.4444,0.5556
+he died from overwork .,el a murit din cauza .,el a sosit in . .,0.0,0.1397,0.5,0.5
+i've lost my .,mi-a cazut o .,mi-am pierdut codul .,0.0,0.2293,0.75,0.25
+mary was merry .,mary era .,mary a fost . .,0.0,0.2625,1.0,0.5236
+is this real silver ?,este asta adevarat ?,este asta de ? ?,0.0,0.4632,0.5,0.6803
+i don't know when he'll come here .,nu stiu cand va veni aici .,nu stiu unde e aici aici .,0.0,0.4167,0.4286,0.5714
+it's a beautiful day .,e o zi frumoasa .,este o zi zi .,0.0,0.1743,0.4,0.6
+i this picture with that one .,am poza asta cu aceea .,am avut acest asta cu asta .,0.0,0.3774,0.5,0.624
+i'm very hungry .,sunt foarte flamand .,sunt foarte foarte .,0.0,0.5686,0.25,0.75
+a is a of .,un este o de masura pentru lungime .,o o este o ramura de . .,0.0,0.1884,0.75,0.5
+i'm pleased to see you .,sunt bucuros sa te vad .,ma bucur sa te cunosc .,0.0,0.3098,0.5,0.5
+he has three brothers .,el are trei frati .,el a facut in .,0.0,0.1454,0.6,0.4
+could you hand me that ?,poti sa-mi dai cheia aia ?,poti sa ma dai ? ?,0.0,0.2782,0.6667,0.5
+"in the bus , a boy made room for an old woman .","in autobuz , un baiat a facut loc pentru o femeie in varsta .","in ciuda , un , , un un un loc pentru un . .",0.0,0.217,0.7143,0.4286
+"his legs are as of , upon of fine gold .",picioarele ii sunt de pe de aur .,grupurile lui sunt de de viitorul de de de de de de de de de .,0.0,0.2822,1.5,0.3547
+it will rain tomorrow .,maine va ploua .,se va fi maine .,0.0,0.3036,0.75,0.4535
+i've got to help them .,trebuie sa-i ajutam .,trebuie sa vorbesc cu . .,0.0,0.42,1.0,0.415
+i .,.,am fost . .,0.0,0.0694,3.0,0.4485
+he is an able .,"el este , , un capabil .",el este un om cu un . .,0.0,0.2697,0.5714,0.5398
+i always keep my promises .,ma tin intotdeauna de .,mi-am pierdut umbrela de .,0.0,0.1579,0.6,0.4
+"""do you have a nickname ?"" ""yes , it's rick .""","o porecla ?"" , e rick .""","- ca un un un un , , nu .",0.0,0.0379,1.2857,0.1215
+a niece is a daughter of one's brother or sister .,nepoata este fiica fratelui sau surorii tale .,o pasare este o unealta de a a . .,0.0,0.1538,1.0,0.2268
+life is sweet .,viata e frumoasa .,viata este . .,0.0,0.3072,0.5,0.5
+children need a lot of sleep .,copiii au nevoie de mult somn .,copiii a nevoie de de . .,0.0,0.4666,0.4286,0.5714
+do you like apples or ?,iti plac sau ?,iti place floarea ? ?,0.0,0.4743,0.75,0.4535
+mary doesn't know if she'll come or not .,mary nu stie daca va veni sau nu .,mary nu nu nu nu nu nu nu nu .,0.0,0.2269,0.6667,0.4251
+it is a drive from new york to boston .,de la new york la boston e un drum de patru ore .,este o o care care sa sa care sa sa la . .,0.0,0.094,0.9231,0.1538
+do i look like a farmer ?,arat eu a fermier ?,imi place sa o ? ?,0.0,0.0807,1.0,0.1848
+i began to see what he was getting at .,am inceput sa inteleg ce sa spuna .,am sa sa fiu cand cand ma la la .,0.0,0.1303,0.875,0.4535
+it's either everything or nothing .,"sau totul , sau nimic .",este este mai mult decat de . .,0.0,0.1225,1.1667,0.1466
+nobody can stop me .,nimeni nu ma poate opri !,nimeni nu ma poate mine .,0.5081,0.7199,0.3333,0.6667
+he out that the plan would cost a lot of money .,el a ca planul va costa o gramada de bani .,a fost ca de a a tinut o de de .,0.0,0.1371,0.7273,0.4545
+people from are weird .,oamenii din madrid sunt .,oamenii sunt sunt de ani .,0.0,0.3599,0.8,0.5545
+has tom ever been married ?,tom a mai fost casatorit vreodata ?,a a tom tom sa inca ?,0.0,0.1558,0.7143,0.2857
+it is very courteous of you to call on me .,este foarte din partea ta sa ma suni .,este foarte foarte sa te sa sa ma suni .,0.3124,0.6098,0.4444,0.6376
+let's see what happens .,sa vedem ce se va intampla .,sa ne gandim de .,0.0,0.0999,0.7143,0.3236
+"he's always cheerful , isn't he ?","el e mereu , nu-i asa ?","este este , , nu-i ?",0.0,0.2252,0.5714,0.4552
+he sat in front of me .,el statea in fata mea .,el a in spatele mea .,0.0,0.2576,0.3333,0.6667
+i assume that at some point tom will just give up .,"presupun ca la un moment dat , tom va renunta .",cred ca e o idee ca tom tom va . .,0.0,0.1588,0.6364,0.3636
+elephants are animals .,elefantii sunt animale .,oamenii sunt sunt sunt .,0.0,0.257,0.75,0.4535
+i like foreign languages !,imi plac limbile straine !,imi place sa imi ! !,0.0,0.324,0.8,0.3697
+i often go to the bookstore .,ma duc des la librarie,nu am mers la la .,0.0,0.1634,1.0,0.1848
+is a .,este o .,allen este o . .,0.0,0.7264,0.6667,0.7854
+do you like snow ?,iti place zapada ?,iti place floarea ?,0.0,0.4671,0.25,0.75
+come and help us .,vino si .,vino si sa fie .,0.0,0.6213,0.6667,0.7854
+it's not going to snow today .,nu va ninge astazi .,nu este sa astazi .,0.0,0.3806,0.4,0.6
+i saw leaving home .,am vazut-o pe de acasa .,am vazut niciodata pe facut .,0.0,0.3425,0.6667,0.5
+i still love the way you smile at me .,inca iubesc felul in care imi .,ma intreb daca ma iubesti la mine .,0.0,0.2653,1.0,0.135
+i love .,imi plac .,imi place sa mult .,0.0,0.6512,1.0,0.5236
+i think he's innocent .,cred ca el este .,cred ca e furios .,0.0,0.4304,0.4,0.6
+do you know the girl standing by the window ?,o cunosti pe fata care sta la fereastra ?,stii cine de a banilor ? ?,0.0,0.0941,0.8889,0.1222
+do you have any questions for me ?,ai ceva intrebari pentru mine ?,ai vreo de pentru mine ?,0.0,0.4357,0.3333,0.6667
+he's always on time for his .,e intotdeauna la timp la intalnirile lui .,el este intotdeauna pentru pentru pentru lui . .,0.0,0.3807,0.875,0.3567
+i read a book .,citesc o carte .,am o o carte .,0.0,0.4377,0.5,0.6803
+it's snowing there .,ninge acolo .,ninge .,0.0,0.3131,0.3333,0.7722
+i am looking for my glasses .,ma uit dupa ochelari .,sunt satul de meu .,0.0,0.0862,0.8,0.2
+it's snowing now .,ninge acum .,ninge acum .,1.0,1.0,0.0,1.0
+my mom doesn't speak english very well .,mama mea nu vorbeste engleza foarte bine .,tatalui meu nu mai mai mult de . .,0.0,0.1062,0.875,0.2378
+my father likes his coffee strong .,tatalui meu ii place cafeaua sa fie tare .,tatal meu nu a place foarte meu .,0.0,0.2548,0.7778,0.3492
+go !,du-te !,excelent !,0.0,0.0758,0.5,0.5
+none of that was true .,nimic din asta nu era adevarat .,jane a fost ca a fost .,0.0,0.1045,0.8571,0.1429
+his are not scientific .,sale nu sunt stiintifice .,explicatia lui nu sunt . .,0.0,0.2757,0.6,0.5545
+i've got some great ideas but i need money .,am cateva idei bune dar am nevoie de bani .,am fost de de de am am am am am am am de .,0.0,0.1275,1.1,0.3437
+i'd like to talk to john .,as vrea sa vorbesc cu john .,mi-ar placea sa vorbesc cu . .,0.0,0.5464,0.4286,0.5714
+i am almost ready .,sunt aproape gata .,sunt sunt de . .,0.0,0.1509,0.75,0.4535
+i wonder if this is love .,ma intreb daca asta este dragoste .,ma intreb daca acest acest lucru .,0.0,0.4852,0.4286,0.5714
+disgusting !,!,dezgustator !,0.0,0.0521,1.0,0.7093
+i hated it .,", l-am urat .",nu am terminat .,0.0,0.1815,0.75,0.25
+beauty without goodness is worth nothing .,frumusetea fara nu nimic .,niciunul noastra este este mai mare .,0.0,0.1915,1.2,0.1718
+did you have a good weekend ?,ai avut un sfarsit de saptamana placut ?,ai un un weekend ? ?,0.0,0.0628,0.625,0.4178
+how many dictionaries do you have ?,cate dictionare ai ?,cate palarii ai ? ?,0.0,0.221,0.5,0.6803
+could you down the price if i buy two ?,puteti pretul daca voi cumpara doua ?,poti fi fi la la la si sa ma ? ?,0.0,0.086,1.4286,0.1157
+divorce is more common nowadays .,a devenit mult mai intalnit in zilele noastre .,viata este mai mai mai decat decat . .,0.0,0.1263,0.7778,0.2222
+", i hope you'll stand by me if i get in trouble .",", sper ca ma vei sustine daca dau de belea .","daca , , dar am , , am am am am .",0.0,0.124,0.9091,0.1753
+how can i you ?,cu ce te pot servi ?,cum pot sa te ajut ?,0.0,0.1991,0.8333,0.3333
+how much do you have ?,cati de multi bani ai ?,cate palarii ai ?,0.0,0.2027,0.6667,0.3861
+mary rose to her feet .,mary s-a in .,mary a spus sa fie . .,0.0,0.2247,1.25,0.3824
+are you looking for someone ?,pe cineva ?,esti sigur pentru ? ?,0.0,0.1117,1.3333,0.2618
+i like a lot of in my coffee .,imi place cafeaua cu mult zahar .,imi place o de de de . .,0.0,0.2534,0.7143,0.4049
+did the baby up ?,s-a trezit ?,ai adus van una ?,0.0,0.0629,1.3333,0.2618
+how do you say that in ?,cum spui asta in ?,cum explici asta in in ? ?,0.0,0.4578,0.6,0.6873
+i asked him to come .,i-am cerut sa vina .,am cerut sa ma .,0.0,0.5366,0.4,0.6
+"finally , it's friday .",in sfarsit e vineri .,"in , , . .",0.0,0.0459,0.6,0.4
+i told them to send me another ticket .,le-am spus sa-mi un alt bilet .,nu am vrut sa ma ma duc .,0.0,0.0924,1.0,0.135
+i worked on a contract .,am lucrat pe un .,am am o o de de .,0.0,0.0805,1.0,0.3437
+i think the is difficult .,cred ca este dificila .,cred ca timpul este mai . .,0.0,0.3327,0.6,0.6873
+i'm meeting a friend after school .,ma intalnesc cu un prieten dupa scoala .,sunt o o scrisoare de la . .,0.0,0.1324,0.875,0.125
+in my country the customs are different .,in tara mea obiceiurile sunt .,in in in in meu de sunt .,0.0,0.2316,0.8333,0.4399
+i had neither nor in .,nu am nici un fel de in .,am fost de de de a am mai mult de de in . .,0.0,0.1975,1.25,0.3824
+he turned when he heard that news .,a devenit alb la fata cand a auzit stirea aceea .,el a recunoscut ca el era sa . .,0.0,0.1024,0.9091,0.1965
+let them do it .,sa o faca .,lasa-ma sa te sa o .,0.0,0.1687,1.0,0.6224
+his that he is the best is true .,lauda sa ca este cel mai bun este adevarata .,lui lui este este mai inalt decat este este .,0.0,0.2075,0.7,0.4
+is this the first time that you've noticed this problem ?,este prima data cand ai observat problema asta ?,este acest acest lucru pe acest aceasta aceasta asta ?,0.0,0.2044,0.7778,0.3188
+food is very hot .,mancarea este de obicei foarte .,maja keuc este foarte foarte . .,0.0,0.3212,0.8333,0.468
+i by train .,eu fac cu trenul .,am avut de de .,0.0,0.0881,0.8,0.2
+he his dad out on the farm .,isi ajuta tatal la ferma .,el a pus pe pe din . .,0.0,0.0678,1.1667,0.1466
+mary the snow off her coat .,mary si-a zapada de pe .,mary a fost pe pe care a . .,0.0,0.198,1.0,0.415
+it's very cold .,e foarte frig .,este foarte cald .,0.0,0.458,0.5,0.5
+get out !,pleaca de aici !,haide !,0.0,0.1033,0.75,0.3144
+freeze !,stai pe loc !,maxim !,0.0,0.0543,0.75,0.3144
+let's catch a quick bite .,sa o pe fuga .,sa incepem o castigator .,0.0,0.154,0.6,0.6
+did you telephone him ?,l-ai sunat ?,ai prevazut cineva ?,0.0,0.1184,1.0,0.2933
+i've had too much coffee .,ai baut prea multa cafea .,am avut foarte mult de . .,0.0,0.1814,1.0,0.156
+don't him for the window . he is not to blame .,nu-l pentru ca a spart . nu este vina lui .,nu nu lasa sa nu nu nu nu se intampla .,0.0,0.1354,0.8182,0.1818
+our friendship is very important to me .,prietenia noastra este foarte importanta pentru mine .,lisa noastra este foarte de mine .,0.0,0.4473,0.375,0.6587
+my computer has got to be useful for something .,calculatorul meu trebuie sa fie bun la ceva .,tatal meu a venit sa o o de de .,0.0,0.1384,0.7778,0.3188
+i am engaged to him .,sunt cu el .,sunt deja cu el .,0.0,0.4951,0.25,0.9071
+"could you call again later , please ?","poti , te rog , sa suni din nou mai tarziu ?","ai putea sa dai explicatii , , , , te rog ?",0.0,0.2202,0.9167,0.3333
+i am at a loss for words .,am ramas fara cuvinte .,sunt o felie de de . .,0.0,0.0916,1.2,0.1718
+i get along well with her .,ma inteleg bine cu ea .,am nevoie de acord cu ea .,0.0,0.2203,0.6667,0.468
+i'm beside myself with joy .,sunt alaturi de mine cu bucurie .,ma simt cu cu .,0.0,0.0996,0.7143,0.3236
+is a branch of philosophy .,etica este o ramura a filozofiei .,epistemologia este o ramura de . .,0.0,0.4295,0.4286,0.5714
+are you feeling sick ?,ti-e rau ?,esti sigur ?,0.0,0.1416,0.6667,0.3333
+i waited for the answer but nobody answered .,"am asteptat raspunsul , dar nimeni nu a raspuns .","am avut de de , am a avut .",0.0,0.089,0.7,0.4171
+i have the hunger of a .,mi-e o foame de .,am citit de de . .,0.0,0.1923,0.8,0.3697
+a can be very .,de poate fi foarte .,o fi fi fi fi fi mult .,0.0,0.0966,1.2,0.3211
+leave your suitcase here .,aici .,uita-te de aici .,0.0,0.5095,1.0,0.7093
+let them do their jobs .,sa faca ce au de facut .,lasa-ma sa nu te in . .,0.0,0.1041,0.8571,0.2857
+he has a good knowledge of french .,el are o buna cunoastere a .,el are un master de .,0.0,0.2984,0.5714,0.4552
+i'm no longer afraid .,nu-mi mai e frica .,nu sunt rusine de . .,0.0,0.0775,1.0,0.1848
+nowadays nobody believes in ghosts .,in zilele astea nimeni nu crede in .,nu a fost niciodata in in . .,0.0,0.1535,0.875,0.375
+he's very .,el este foarte .,el este foarte sexy .,0.0,0.8494,0.25,0.9071
+no problem !,nici o problema !,nu nu !,0.0,0.0273,0.75,0.2785
+i expect that he will help us .,ma astept ca el ne va ajuta .,am spus ca va va . .,0.0,0.1156,0.625,0.3952
+drive carefully .,condu cu atentie .,condu prudent .,0.0,0.2851,0.5,0.5571
+i myself on the bathroom .,m-am pe din baie .,m-am asezat pe pe pe care . .,0.0,0.191,1.0,0.4816
+he looks young .,pare tanar .,el a facut .,0.0,0.085,1.0,0.2933
+i was forced to sell my car .,eu am fost fortat sa-mi masina .,am fost sa sa pierd . .,0.0,0.2402,0.7143,0.4286
+i can't tell you who did that .,nu-ti pot spune cine a facut asta .,nu pot spune ce ai putea sa asta .,0.0,0.4243,0.625,0.4756
+activist groups for the environment and food safety question the product s safety .,grupurile militante pentru mediu si siguranta alimentara se indoiesc de siguranta produsului .,grupurile militante si si si si alimentara alimentara alimentara de semnul intrebarii .,0.0,0.444,0.5385,0.4615
+it rained yesterday .,ieri a plouat sanatos .,a nins o experienta .,0.0,0.1554,0.8,0.4
+he felt tired .,el se simtea obosit .,el a facut .,0.0,0.0773,0.6,0.4357
+i think it's time for me to get a new pair of glasses .,cred ca e vremea sa-mi iau o noua pereche de ochelari .,cred ca e timpul pentru mine sa o o de de .,0.0,0.2183,0.5833,0.5
+i don't want to you .,nu vreau sa-ti fac rau .,nu vreau sa te fortez .,0.0,0.4275,0.5,0.5
+environmental problems call for quick action .,problemele de mediu necesita actiuni .,sa se va va pentru pentru . .,0.0,0.0812,1.1667,0.1466
+i like playing tennis and golf .,imi place sa joc tenis si .,imi place sa ma uit . .,0.0,0.4431,0.4286,0.5714
+i couldn't make him understand my english .,nu l-am putut face sa engleza mea .,nu am vazut sa ma uit .,0.0,0.1305,0.625,0.3952
+let's start over .,sa incepem din nou .,sa incepem miscam .,0.0,0.4938,0.4,0.6536
+everyone admired his .,toti i-au admirat .,toti lumea mai mult . .,0.0,0.1907,1.0,0.415
+became more expensive than gold .,mai decat aurul .,oamenii a mai mult mai mult decat de . .,0.0,0.2747,1.75,0.4645
+mary lost her glasses .,mary si-a pierdut ochelarii .,mary a vazut pe mary .,0.0,0.1464,0.8,0.3697
+i tom .,l-am pe tom .,l-am tom pe tom .,0.0,0.6946,0.25,0.9071
+i read the book that changed my insight into many things .,"recent , am citit cartea care mi-a schimbat asupra multor lucruri .",am trecut in ca sa-mi ce si sa ma in tren .,0.0,0.1376,0.9167,0.1667
+it's not that easy .,nu este asa de usor .,nu e asta .,0.0,0.1817,0.6667,0.3861
+i'm sick of this place .,m-am saturat de acest loc .,sunt saturat de acest loc .,0.7598,0.7933,0.1667,0.8333
+i'm starved .,sunt mort de foame .,sunt epuizat .,0.0,0.1619,0.6,0.4784
+did i miss anything ?,am ceva ?,am facut cineva ?,0.0,0.3127,0.6667,0.5865
+is there anything else to eat ?,mai este si altceva de mancare ?,e este de la sa ?,0.0,0.1402,0.7143,0.4552
+he got up at five as usual .,s-a trezit la cinci ca de obicei .,el a decis de de de . .,0.0,0.1025,0.75,0.25
+he crossed the street .,el a traversat strada .,el a sosit . .,0.0,0.0994,0.4,0.6
+emily ate an orange .,emily a mancat o portocala .,emily a o o . .,0.0,0.2129,0.3333,0.6667
+can you hold on for a second ?,poti sa astepti un moment ?,poti sa dai pentru o o ? ?,0.0,0.2735,0.8333,0.4399
+do tom and mary know what happened ?,tom si mary stiu ce s-a intamplat ?,chiar ce mary ce mary ce a facut ?,0.0,0.1357,0.75,0.3567
+i want to eat some cheese .,vreau sa mananc niste branza .,vreau sa mananc ceva .,0.0,0.5229,0.3333,0.7155
+i will do my best in everything .,imi voi da silinta in toate .,voi voi mai mai in in in .,0.0,0.1928,0.7143,0.4049
+happiness is a flower .,fericirea este o floare .,fericirea este o cantareata . .,0.0,0.6411,0.4,0.7394
+how are we going to them ?,cum ii vei ?,cat de ce va sa cumpere ?,0.0,0.1428,1.5,0.1912
+"i may be , but it doesn't mean i don't talk to people .","s-ar putea sa fiu , dar nu inseamna ca nu vorbesc cu oamenii .","nu pot sa fiu , dar nu nu pot sa nu vreau sa .",0.2892,0.2906,0.5714,0.5
+i no longer live in boston .,nu mai locuiesc in boston .,nu am fost in in in .,0.0,0.1567,0.6667,0.468
+never lose hope .,sa nu-ti niciodata speranta .,nu-l nu-i place .,0.0,0.0964,0.8,0.2179
+it doesn't matter to me if you take that book .,nu conteaza pentru mine daca iei cartea aia .,nu ma deranjeaza daca te . .,0.0,0.1702,0.6667,0.3667
+next year i'll go to the sea .,anul viitor voi merge la mare .,a a la sa sa la la .,0.0,0.052,0.8571,0.2699
+i can't stay here forever .,nu pot sa stau aici la .,nu pot sa fiu aici .,0.0,0.4588,0.2857,0.7587
+let's wait and see and drink some tea .,sa asteptam si sa bem un ceai .,sa ne si si si si si si . .,0.0,0.1117,0.875,0.3401
+merry christmas !,craciun fericit !,noapte ! !,0.0,0.0613,0.6667,0.3333
+"i am writing on behalf of my husband , who is in the hospital .","scriu in numele meu , care este in spital .","sunt sunt de de , , , , , este este este .",0.0,0.1388,1.0,0.2672
+people under 18 cannot get married .,persoanele sub 18 ani nu se pot casatori .,oamenii sub 18 nu se intampla casatori de . .,0.0,0.3688,0.5556,0.6376
+i clean my room almost every day .,eu imi fac in camera aproape in fiecare zi .,mi-am pierdut in in fiecare zi zi .,0.0,0.3615,0.6,0.5446
+"you finished ?"" the contrary , i have not even yet .""","- ai terminat ? - , nici n-am inceput inca .","ai putea ca nu , , , nu nu nu .",0.0,0.1182,0.8182,0.2727
+it's as clear as .,este la fel de clar ca si .,este o de de ce a . .,0.0,0.1758,0.625,0.375
+i need to find a flat to rent in barcelona .,trebuie sa gasesc un de inchiriat in barcelona .,trebuie sa ma o sa sa in in .,0.0,0.2557,0.5556,0.4444
+i was to hear what had happened .,am fost uimit cand am auzit ce sa intamplat .,am fost sa sa fie ce . .,0.0,0.1619,0.6,0.4357
+his dream came true .,visul lui s-a .,tatal lui a facut . .,0.0,0.1814,1.0,0.415
+i have a bad imagination .,am o slaba .,am o un . .,0.0,0.1467,0.5,0.6803
+my is running seconds faster .,ceasul meu cu cinci secunde pe zi .,tatal meu este mai de de de a .,0.0,0.1326,0.875,0.2378
+hi . how are you ?,"salut , ce faci ?","buna , ce faci ?",0.6687,0.5466,0.2,0.8
+did you call me up last night ?,m-ai sunat azi-noapte ?,ai putea sa ma noaptea ? ?,0.0,0.276,1.5,0.1912
+i created by my own hands .,l-am creat pe cu propriile .,nu am nicio de de meu .,0.0,0.0921,1.0,0.156
+"in the end , he recognized his own mistakes .","intr-un final , el si-a recunoscut .","in elvetia , , a a in in fiecare . .",0.0,0.1566,1.2857,0.2315
+i have a dream .,am un vis .,am o pisica .,0.0,0.1443,0.5,0.5
+"before going home , i have a few drinks to relax .","inainte de a ma duce acasa , iau cateva bauturi pentru .","in primul , , am nevoie de o sa sa . .",0.0,0.122,0.9167,0.1667
+how many died ?,cat de multi au murit ?,cate palarii ? ?,0.0,0.1404,0.8333,0.193
+come whenever you want .,vino cand vrei .,vino bine doresti .,0.0,0.2332,0.5,0.5
+i have the internet on my phone .,am internet pe telefonul meu .,am primit pe pe meu .,0.0,0.1706,0.3333,0.6667
+how are you ? did you have a good trip ?,ce mai faci ? ai avut o calatorie buna ?,cate ce ai faci ca un loc ?,0.0,0.2288,0.8,0.3268
+maybe she wasn't talking about you .,poate nu despre tine .,poate poate ca sa te te . .,0.0,0.2299,1.2,0.3211
+i didn't always believe that .,n-am crezut asta .,nu am vazut niciodata asta .,0.0,0.2894,1.0,0.415
+i'm pretty sure tom and mary are wrong .,sunt destul de sigur ca tom si mary nu au dreptate .,sunt sigur de tom tom si mary sunt . .,0.0,0.3287,0.5,0.5367
+it seems that his sister is a good cook .,se pare ca sora lui este o bucatareasa buna .,este ca este este este un bun . .,0.0,0.1507,0.7,0.3128
+he has enough willpower .,are destula vointa .,el are propria . .,0.0,0.1463,0.75,0.4535
+i am ricardo .,eu sunt ricardo .,sunt curioasa .,0.0,0.2286,0.5,0.5571
+let's go for a ride in my car .,mergem in cu masina mea .,sa sa o intr-o in in . .,0.0,0.1045,1.1667,0.2933
+"he is my , but i don't know him well .","el este meu , dar nu-l cunosc bine .","el nu , , dar nu nu nu este mai . .",0.0,0.3026,0.8889,0.391
+doctors and hospitals should help everyone .,medicii si spitalele ar trebui sa ajute pe toata lumea .,medicii si spitalele si trebui sa se va . .,0.0,0.5238,0.4545,0.5666
+i couldn't stand the .,nu puteam suporta .,nu am baut . .,0.0,0.1263,0.75,0.4535
+he would like to have another cup of coffee .,el ar vrea sa inca o ceasca de cafea .,el a sa sa sa de de de .,0.0,0.1485,0.6,0.4171
+i love rock .,imi place .,imi place .,1.0,1.0,0.0,1.0
+i'm halfway through this novel .,am terminat jumatate din acest roman politist .,sunt saturat de acest loc .,0.0,0.1449,0.75,0.2785
+he has a to be .,are tendinta de a fi .,el a o o experienta . .,0.0,0.1404,1.0,0.312
+i'm doing what's necessary .,eu fac ceea ce este necesar .,sunt foarte bine . .,0.0,0.1014,0.8571,0.1618
+i totally agree with you .,sunt intru totul de acord cu tine .,sunt de acord cu cu tine .,0.0,0.5052,0.375,0.7905
+i'd like to stay for one night .,as dori sa raman o noapte .,as vrea sa sa vorbesc cu . .,0.0,0.1123,0.7143,0.4049
+i'm really sorry about all this .,chiar imi pare rau despre asta .,sunt saturat de de de asta .,0.0,0.216,0.7143,0.2857
+do you speak chinese ?,vorbesti chineza ?,vorbiti engleza ?,0.0,0.2903,0.6667,0.3333
+human often lack insight into their own faults and .,"adesea , umane nu isi inteleg propriile greseli si .",relatiile diplomatice au fost intotdeauna de oameni au si si si de . .,0.0,0.2173,1.2,0.1718
+don't bother to call tom .,nu te sa-l chemi pe tom .,nu te sa sa-l chemi tom .,0.0,0.6569,0.2857,0.8571
+i don't remember what his name is .,nu-mi amintesc care este numele lui .,nu stiu ce ce nu e .,0.0,0.1161,0.8571,0.1429
+how long were you married to tom ?,cat timp ai fost cu tom ?,cat timp ce sa sa tom tom tom ?,0.0,0.3838,0.7143,0.5115
+can you also play the ?,poti sa canti si la ?,poti sa dai explicatii la ? ?,0.0,0.3854,0.5,0.624
+did you wash your hands ?,te-ai spalat pe ?,ai indeplinit obiectivele ?,0.0,0.116,0.75,0.25
+he saw the girl .,el a vazut fata .,el a sosit la .,0.0,0.1382,0.4,0.6
+my name is jack .,numele meu este jack .,ma numesc ricardo .,0.0,0.1582,0.8,0.2179
+i'm tom .,il pe tom .,sunt tom de tom .,0.0,0.337,0.75,0.4535
+i don't want to go if you don't go with me .,nu vreau sa merg daca nu mergi cu mine .,nu vreau sa ma daca daca ma ma cu mine .,0.0,0.4797,0.4,0.6724
+mary is tom's cousin .,mary este vara lui tom .,mary este lui lui lui .,0.0,0.3941,0.3333,0.6667
+don't be so condescending .,nu fi atat de .,nu fi fi mineri .,0.0,0.1911,0.4,0.6
+i'm on a .,sunt pe o .,sunt o vegetarian .,0.0,0.2492,0.5,0.75
+for whom do the ?,pentru cine bat clopotele ?,a a a pentru o ? ?,0.0,0.2083,1.2,0.3437
+let's see how the out before we decide .,sa vedem cum se inainte de a .,sa ne gandim de de a fi de de . .,0.0,0.2008,1.0,0.4334
+it's a story .,e o poveste .,este o chestiune . .,0.0,0.2425,0.75,0.4535
+"can i have some , please ?","imi dai niste suc , te rog ?","pot sa ma , , , , te rog ?",0.2627,0.2802,0.75,0.4535
+i charge my phone .,imi incarc telefonul zilnic .,mi-am pierdut umbrela de .,0.0,0.0894,0.8,0.2
+our dog has gone away .,cainele nostru a .,mama lui a devenit . .,0.0,0.1198,1.0,0.415
+i live in a european country .,eu traiesc intr-o tara .,locuiesc in intr-o tara tara .,0.0,0.6425,0.6,0.5545
+i make 100 a day .,castig 100 de euro pe zi .,ma 100 pe zi .,0.0,0.2181,0.4286,0.6472
+do you know how to speak romanian ?,stii sa vorbesti ?,stii ce acest lucru ?,0.0,0.2169,0.75,0.4535
+i'm really glad you're here .,ma bucur foarte mult ca esti aici .,sunt sigur ca ca aici .,0.0,0.1791,0.625,0.4178
+do you get the that all of our politicians are too old ?,ai ca toti politicienii nostri sunt prea in varsta ?,crezi ca de de de de de de de ? ?,0.0,0.0519,0.9,0.1921
+do you speak hebrew ?,vorbesti ebraica ?,vorbesti suedeza ?,0.0,0.44,0.3333,0.6667
+i know what you think of me .,stiu ce crezi despre mine .,nu te ce ce ma mine .,0.0,0.2215,0.6667,0.468
+his record will never be broken .,lui nu va fi niciodata .,caracterul lui nu poate fi . .,0.0,0.2271,0.5,0.624
+he doesn't believe in global warming .,nu crede in globala .,el nu a in in in . .,0.0,0.1042,1.0,0.4816
+i'd like to return a car .,as dori sa masina .,as vrea sa sa o . .,0.0,0.1509,0.8,0.5155
+i like playing the piano .,imi place sa cant la pian .,imi place sa citesc .,0.0,0.5001,0.4286,0.6472
+is there such thing as a selfless act ?,exista cu adevarat ?,e este ca a a un un loc ?,0.0,0.1085,2.0,0.1653
+he goes to school by bicycle .,el merge la scoala cu bicicleta .,el a la scoala cu de . .,0.0,0.3771,0.4286,0.6748
+a japanese would never do such a thing .,un nu ar face niciodata asa ceva .,un un un nu nu nu o o o o o .,0.0,0.0888,1.125,0.3112
+i'd like to stay here with them .,mi-ar placea sa stau aici cu ei .,mi-ar placea sa vorbesc cu ei .,0.0,0.563,0.25,0.7905
+none of them are present .,niciunul dintre ei nu e prezent .,oamenii sunt sunt sunt . .,0.0,0.1313,0.8571,0.1517
+it'll be a fun weekend .,va fi un sfarsit de saptamana distractiv .,poate fi o zi de . .,0.0,0.0599,0.625,0.3952
+how can i you ?,cum pot sa te ?,cum pot sa te ajut ?,0.5373,0.8144,0.2,0.9242
+is someone on the door ?,bate cineva la usa ?,este este o pe care ?,0.0,0.0951,1.0,0.1848
+love is crazy .,iubirea este o .,dragostea este este .,0.0,0.3242,0.5,0.5
+he's very intelligent .,el este foarte inteligent .,el este foarte foarte .,0.0,0.5087,0.2,0.8
+.,.,rahat .,0.0,0.0833,1.0,0.7093
+"as soon as she saw me , she started to cry .",de indata ce m-a vazut a inceput sa planga .,"de indata de ce , , a sa sa . .",0.0,0.2399,0.5,0.5764
+"on the house , tom .","pe casa , tom !","buna , , tom .",0.0,0.2044,0.6,0.4
+i was slightly surprised .,am fost putin suprins .,am fost foarte . .,0.0,0.244,0.4,0.6
+!,.,felicitari !,0.0,0.0,2.0,0.0
+houdini was a famous .,houdini a fost un escapolog celebru .,houdini a fost un escapolog .,0.6732,0.7612,0.1429,0.9104
+do you have any clue to the mystery ?,ai vreun indiciu pentru mister ?,ai vreo vreo la la gara ?,0.0,0.1304,0.8333,0.312
+a war is an awful thing .,razboiul este un lucru .,o o este o carte . .,0.0,0.1383,1.0,0.3437
+"because of your advice , i was able to succeed .","dumneavoastra , am reusit .","in de de , , , a fost de de .",0.0,0.0983,1.8,0.2681
+is there any chance of his recovery ?,e vreo sansa ca el sa se ?,este este este dintre ? ?,0.0,0.1051,0.875,0.1393
+no one could solve the problem .,nimeni nu a putut sa problema .,nimeni nu a putut sa puzzle-ul .,0.6435,0.6634,0.1429,0.8571
+don't take any .,nu-ti riscuri .,nu te munitia . .,0.0,0.1175,1.3333,0.2618
+love is never without .,nu exista dragoste fara .,dragostea nu este o de de .,0.0,0.3805,1.0,0.3437
+do you speak ?,vorbesti ?,vorbesti suedeza ?,0.0,0.7001,0.5,0.8299
+happy mother's day !,la multi ani de ziua mamei !,in zi zi .,0.0,0.0531,1.0,0.0
+how did you get to know him ?,cum ai ajuns sa-l cunosti ?,cum ai cineva sa el ?,0.0,0.2015,0.5,0.5
+i am sick .,sunt bolnav .,sunt bolnav .,1.0,1.0,0.0,1.0
+i didn't think i'd meet you here .,nu ma gandeam ca o sa te intalnesc aici .,nu cred ca nu cred ca te .,0.0,0.1207,0.7,0.4357
+"as a matter of fact , he knows very little of the matter .","de fapt , stie foarte despre aceasta chestiune .","o de de , , , a a un loc .",0.0,0.0813,0.8889,0.3055
+environmental pollution changes all over earth .,poluarea mediului a schimbari pe intreaga a .,dan a a fost o pentru a a . .,0.0,0.1129,0.875,0.3401
